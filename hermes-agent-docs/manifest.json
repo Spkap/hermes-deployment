@@ -1,0 +1,3469 @@
+{
+  "generatedAt": "2026-06-12T14:02:05.621Z",
+  "sitemapUrl": "https://hermes-agent.nousresearch.com/docs/sitemap.xml",
+  "pageCount": 346,
+  "failureCount": 0,
+  "pages": [
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/index.html",
+      "textPath": "text/docs/index.txt",
+      "bytes": 33633,
+      "title": "Hermes Agent"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/assets/files/llms-full-04ee8aacb3095705ef23117b67e0238a.txt",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/plain; charset=utf-8",
+      "rawPath": "raw/docs/assets/files/llms-full-04ee8aacb3095705ef23117b67e0238a.txt",
+      "textPath": "text/docs/assets/files/llms-full-04ee8aacb3095705ef23117b67e0238a.txt",
+      "bytes": 2884091,
+      "title": "llms-full-04ee8aacb3095705ef23117b67e0238a.txt"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/acp-internals",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/acp-internals.html",
+      "textPath": "text/docs/developer-guide/acp-internals.txt",
+      "bytes": 39127,
+      "title": "ACP Internals"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/adding-platform-adapters",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/adding-platform-adapters.html",
+      "textPath": "text/docs/developer-guide/adding-platform-adapters.txt",
+      "bytes": 223809,
+      "title": "Adding a Platform Adapter"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/adding-providers",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/adding-providers.html",
+      "textPath": "text/docs/developer-guide/adding-providers.txt",
+      "bytes": 73932,
+      "title": "Adding Providers"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/adding-tools",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/adding-tools.html",
+      "textPath": "text/docs/developer-guide/adding-tools.txt",
+      "bytes": 82748,
+      "title": "Adding Tools"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/agent-loop",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/agent-loop.html",
+      "textPath": "text/docs/developer-guide/agent-loop.txt",
+      "bytes": 56526,
+      "title": "Agent Loop Internals"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/architecture",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/architecture.html",
+      "textPath": "text/docs/developer-guide/architecture.txt",
+      "bytes": 63409,
+      "title": "Architecture"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/browser-supervisor",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/browser-supervisor.html",
+      "textPath": "text/docs/developer-guide/browser-supervisor.txt",
+      "bytes": 49649,
+      "title": "Browser CDP Supervisor"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/context-compression-and-caching.html",
+      "textPath": "text/docs/developer-guide/context-compression-and-caching.txt",
+      "bytes": 75979,
+      "title": "Context Compression and Caching"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/context-engine-plugin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/context-engine-plugin.html",
+      "textPath": "text/docs/developer-guide/context-engine-plugin.txt",
+      "bytes": 74046,
+      "title": "Building a Context Engine Plugin"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/contributing",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/contributing.html",
+      "textPath": "text/docs/developer-guide/contributing.txt",
+      "bytes": 61326,
+      "title": "Contributing"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/creating-skills",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/creating-skills.html",
+      "textPath": "text/docs/developer-guide/creating-skills.txt",
+      "bytes": 114944,
+      "title": "Creating Skills"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/cron-internals",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/cron-internals.html",
+      "textPath": "text/docs/developer-guide/cron-internals.txt",
+      "bytes": 57082,
+      "title": "Cron Internals"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/extending-the-cli",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/extending-the-cli.html",
+      "textPath": "text/docs/developer-guide/extending-the-cli.txt",
+      "bytes": 77248,
+      "title": "Extending the CLI"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/gateway-internals",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/gateway-internals.html",
+      "textPath": "text/docs/developer-guide/gateway-internals.txt",
+      "bytes": 55020,
+      "title": "Gateway Internals"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/image-gen-provider-plugin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/image-gen-provider-plugin.html",
+      "textPath": "text/docs/developer-guide/image-gen-provider-plugin.txt",
+      "bytes": 106008,
+      "title": "Building an Image Generation Provider Plugin"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/memory-provider-plugin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/memory-provider-plugin.html",
+      "textPath": "text/docs/developer-guide/memory-provider-plugin.txt",
+      "bytes": 94922,
+      "title": "Building a Memory Provider Plugin"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/model-provider-plugin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/model-provider-plugin.html",
+      "textPath": "text/docs/developer-guide/model-provider-plugin.txt",
+      "bytes": 83100,
+      "title": "Building a Model Provider Plugin"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/plugin-llm-access",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/plugin-llm-access.html",
+      "textPath": "text/docs/developer-guide/plugin-llm-access.txt",
+      "bytes": 128040,
+      "title": "Plugin LLM Access"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/programmatic-integration",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/programmatic-integration.html",
+      "textPath": "text/docs/developer-guide/programmatic-integration.txt",
+      "bytes": 39545,
+      "title": "Programmatic Integration"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/prompt-assembly",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/prompt-assembly.html",
+      "textPath": "text/docs/developer-guide/prompt-assembly.txt",
+      "bytes": 66498,
+      "title": "Prompt Assembly"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/provider-runtime",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/provider-runtime.html",
+      "textPath": "text/docs/developer-guide/provider-runtime.txt",
+      "bytes": 41313,
+      "title": "Provider Runtime Resolution"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/session-storage",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/session-storage.html",
+      "textPath": "text/docs/developer-guide/session-storage.txt",
+      "bytes": 133708,
+      "title": "Session Storage"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/tools-runtime",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/tools-runtime.html",
+      "textPath": "text/docs/developer-guide/tools-runtime.txt",
+      "bytes": 58347,
+      "title": "Tools Runtime"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/trajectory-format",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/trajectory-format.html",
+      "textPath": "text/docs/developer-guide/trajectory-format.txt",
+      "bytes": 70686,
+      "title": "Trajectory Format"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/video-gen-provider-plugin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/video-gen-provider-plugin.html",
+      "textPath": "text/docs/developer-guide/video-gen-provider-plugin.txt",
+      "bytes": 91460,
+      "title": "Building a Video Generation Provider Plugin"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/web-search-provider-plugin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/developer-guide/web-search-provider-plugin.html",
+      "textPath": "text/docs/developer-guide/web-search-provider-plugin.txt",
+      "bytes": 92634,
+      "title": "Building a Web Search Provider Plugin"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/installation",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/getting-started/installation.html",
+      "textPath": "text/docs/getting-started/installation.txt",
+      "bytes": 45725,
+      "title": "Installation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/learning-path",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/getting-started/learning-path.html",
+      "textPath": "text/docs/getting-started/learning-path.txt",
+      "bytes": 43929,
+      "title": "Learning Path"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/nix-setup",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/getting-started/nix-setup.html",
+      "textPath": "text/docs/getting-started/nix-setup.txt",
+      "bytes": 164874,
+      "title": "Nix & NixOS Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/quickstart",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/getting-started/quickstart.html",
+      "textPath": "text/docs/getting-started/quickstart.txt",
+      "bytes": 72603,
+      "title": "Quickstart"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/termux",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/getting-started/termux.html",
+      "textPath": "text/docs/getting-started/termux.txt",
+      "bytes": 58080,
+      "title": "Hermes on Android with Termux"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/updating",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/getting-started/updating.html",
+      "textPath": "text/docs/getting-started/updating.txt",
+      "bytes": 66629,
+      "title": "Updating & Uninstalling"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/automate-with-cron",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/automate-with-cron.html",
+      "textPath": "text/docs/guides/automate-with-cron.txt",
+      "bytes": 100311,
+      "title": "Automate Anything with Cron"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/automation-blueprints",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/automation-blueprints.html",
+      "textPath": "text/docs/guides/automation-blueprints.txt",
+      "bytes": 150824,
+      "title": "Automation Blueprints"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/aws-bedrock",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/aws-bedrock.html",
+      "textPath": "text/docs/guides/aws-bedrock.txt",
+      "bytes": 53402,
+      "title": "AWS Bedrock"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/azure-foundry",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/azure-foundry.html",
+      "textPath": "text/docs/guides/azure-foundry.txt",
+      "bytes": 82098,
+      "title": "Microsoft Foundry"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/build-a-hermes-plugin.html",
+      "textPath": "text/docs/guides/build-a-hermes-plugin.txt",
+      "bytes": 390946,
+      "title": "Build a Hermes Plugin"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/cron-script-only",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/cron-script-only.html",
+      "textPath": "text/docs/guides/cron-script-only.txt",
+      "bytes": 68192,
+      "title": "Script-Only Cron Jobs"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/cron-troubleshooting",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/cron-troubleshooting.html",
+      "textPath": "text/docs/guides/cron-troubleshooting.txt",
+      "bytes": 57571,
+      "title": "Cron Troubleshooting"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/daily-briefing-bot",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/daily-briefing-bot.html",
+      "textPath": "text/docs/guides/daily-briefing-bot.txt",
+      "bytes": 65371,
+      "title": "Tutorial: Build a Daily Briefing Bot"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/delegation-patterns",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/delegation-patterns.html",
+      "textPath": "text/docs/guides/delegation-patterns.txt",
+      "bytes": 72813,
+      "title": "Delegation & Parallel Work"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/github-pr-review-agent",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/github-pr-review-agent.html",
+      "textPath": "text/docs/guides/github-pr-review-agent.txt",
+      "bytes": 73270,
+      "title": "Tutorial: Build a GitHub PR Review Agent"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/google-gemini",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/google-gemini.html",
+      "textPath": "text/docs/guides/google-gemini.txt",
+      "bytes": 53303,
+      "title": "Google Gemini"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/local-llm-on-mac",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/local-llm-on-mac.html",
+      "textPath": "text/docs/guides/local-llm-on-mac.txt",
+      "bytes": 58802,
+      "title": "Run Local LLMs on Mac"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/local-ollama-setup",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/local-ollama-setup.html",
+      "textPath": "text/docs/guides/local-ollama-setup.txt",
+      "bytes": 59544,
+      "title": "Run Hermes Locally with Ollama — Zero API Cost"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/microsoft-graph-app-registration",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/microsoft-graph-app-registration.html",
+      "textPath": "text/docs/guides/microsoft-graph-app-registration.txt",
+      "bytes": 52152,
+      "title": "Register a Microsoft Graph Application"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/migrate-from-openclaw.html",
+      "textPath": "text/docs/guides/migrate-from-openclaw.txt",
+      "bytes": 65096,
+      "title": "Migrate from OpenClaw"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/minimax-oauth",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/minimax-oauth.html",
+      "textPath": "text/docs/guides/minimax-oauth.txt",
+      "bytes": 42748,
+      "title": "MiniMax OAuth"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/oauth-over-ssh",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/oauth-over-ssh.html",
+      "textPath": "text/docs/guides/oauth-over-ssh.txt",
+      "bytes": 60833,
+      "title": "OAuth over SSH / Remote Hosts"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/operate-teams-meeting-pipeline",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/operate-teams-meeting-pipeline.html",
+      "textPath": "text/docs/guides/operate-teams-meeting-pipeline.txt",
+      "bytes": 63566,
+      "title": "Operate the Teams Meeting Pipeline"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/pipe-script-output",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/pipe-script-output.html",
+      "textPath": "text/docs/guides/pipe-script-output.txt",
+      "bytes": 51878,
+      "title": "Pipe Script Output to Messaging Platforms"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/python-library",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/python-library.html",
+      "textPath": "text/docs/guides/python-library.txt",
+      "bytes": 104758,
+      "title": "Using Hermes as a Python Library"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/run-hermes-with-nous-portal",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/run-hermes-with-nous-portal.html",
+      "textPath": "text/docs/guides/run-hermes-with-nous-portal.txt",
+      "bytes": 66697,
+      "title": "Run Hermes Agent with Nous Portal"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/run-nemotron-3-ultra-free",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/run-nemotron-3-ultra-free.html",
+      "textPath": "text/docs/guides/run-nemotron-3-ultra-free.txt",
+      "bytes": 43328,
+      "title": "Run Nemotron 3 Ultra free in Hermes Agent"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/team-telegram-assistant",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/team-telegram-assistant.html",
+      "textPath": "text/docs/guides/team-telegram-assistant.txt",
+      "bytes": 87430,
+      "title": "Set Up a Team Telegram Assistant"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/tips",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/tips.html",
+      "textPath": "text/docs/guides/tips.txt",
+      "bytes": 68479,
+      "title": "Tips & Best Practices"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/use-mcp-with-hermes",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/use-mcp-with-hermes.html",
+      "textPath": "text/docs/guides/use-mcp-with-hermes.txt",
+      "bytes": 102620,
+      "title": "Use MCP with Hermes"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/use-soul-with-hermes",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/use-soul-with-hermes.html",
+      "textPath": "text/docs/guides/use-soul-with-hermes.txt",
+      "bytes": 57123,
+      "title": "Use SOUL.md with Hermes"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/use-voice-mode-with-hermes",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/use-voice-mode-with-hermes.html",
+      "textPath": "text/docs/guides/use-voice-mode-with-hermes.txt",
+      "bytes": 83995,
+      "title": "Use Voice Mode with Hermes"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/webhook-github-pr-review",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/webhook-github-pr-review.html",
+      "textPath": "text/docs/guides/webhook-github-pr-review.txt",
+      "bytes": 94286,
+      "title": "Automated GitHub PR Comments with Webhooks"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/work-with-skills",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/work-with-skills.html",
+      "textPath": "text/docs/guides/work-with-skills.txt",
+      "bytes": 69661,
+      "title": "Working with Skills"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/xai-grok-oauth",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/guides/xai-grok-oauth.html",
+      "textPath": "text/docs/guides/xai-grok-oauth.txt",
+      "bytes": 68703,
+      "title": "xAI Grok OAuth (SuperGrok / X Premium+)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/integrations/",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/integrations/index.html",
+      "textPath": "text/docs/integrations/index.txt",
+      "bytes": 39484,
+      "title": "Integrations"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/integrations/nous-portal",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/integrations/nous-portal.html",
+      "textPath": "text/docs/integrations/nous-portal.txt",
+      "bytes": 63467,
+      "title": "Nous Portal"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/integrations/providers",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/integrations/providers.html",
+      "textPath": "text/docs/integrations/providers.txt",
+      "bytes": 291609,
+      "title": "AI Providers"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/automation-blueprints-catalog",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/automation-blueprints-catalog.html",
+      "textPath": "text/docs/reference/automation-blueprints-catalog.txt",
+      "bytes": 28200,
+      "title": "Automation Blueprints"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/cli-commands",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/cli-commands.html",
+      "textPath": "text/docs/reference/cli-commands.txt",
+      "bytes": 231871,
+      "title": "CLI Commands Reference"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/environment-variables",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/environment-variables.html",
+      "textPath": "text/docs/reference/environment-variables.txt",
+      "bytes": 135696,
+      "title": "Environment Variables Reference"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/faq",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/faq.html",
+      "textPath": "text/docs/reference/faq.txt",
+      "bytes": 153242,
+      "title": "FAQ & Troubleshooting"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/mcp-config-reference",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/mcp-config-reference.html",
+      "textPath": "text/docs/reference/mcp-config-reference.txt",
+      "bytes": 72386,
+      "title": "MCP Config Reference"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/model-catalog",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/model-catalog.html",
+      "textPath": "text/docs/reference/model-catalog.txt",
+      "bytes": 42433,
+      "title": "Model Catalog"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/optional-skills-catalog",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/optional-skills-catalog.html",
+      "textPath": "text/docs/reference/optional-skills-catalog.txt",
+      "bytes": 68849,
+      "title": "Optional Skills Catalog"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/profile-commands",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/profile-commands.html",
+      "textPath": "text/docs/reference/profile-commands.txt",
+      "bytes": 91764,
+      "title": "Profile Commands Reference"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/skills-catalog",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/skills-catalog.html",
+      "textPath": "text/docs/reference/skills-catalog.txt",
+      "bytes": 54075,
+      "title": "Bundled Skills Catalog"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/slash-commands",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/slash-commands.html",
+      "textPath": "text/docs/reference/slash-commands.txt",
+      "bytes": 69559,
+      "title": "Slash Commands Reference"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/tools-reference",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/tools-reference.html",
+      "textPath": "text/docs/reference/tools-reference.txt",
+      "bytes": 63502,
+      "title": "Built-in Tools Reference"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/reference/toolsets-reference",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/reference/toolsets-reference.html",
+      "textPath": "text/docs/reference/toolsets-reference.txt",
+      "bytes": 50485,
+      "title": "Toolsets Reference"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/search",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/search.html",
+      "textPath": "text/docs/search.txt",
+      "bytes": 12331,
+      "title": "Search the documentation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/skills/",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/skills/index.html",
+      "textPath": "text/docs/skills/index.txt",
+      "bytes": 14720,
+      "title": "Skills Hub"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/checkpoints-and-rollback",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/checkpoints-and-rollback.html",
+      "textPath": "text/docs/user-guide/checkpoints-and-rollback.txt",
+      "bytes": 54997,
+      "title": "Checkpoints and /rollback"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/cli",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/cli.html",
+      "textPath": "text/docs/user-guide/cli.txt",
+      "bytes": 89360,
+      "title": "CLI Interface"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/configuration",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/configuration.html",
+      "textPath": "text/docs/user-guide/configuration.txt",
+      "bytes": 378726,
+      "title": "Configuration"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/configuring-models",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/configuring-models.html",
+      "textPath": "text/docs/user-guide/configuring-models.txt",
+      "bytes": 71501,
+      "title": "Configuring Models"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/desktop",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/desktop.html",
+      "textPath": "text/docs/user-guide/desktop.txt",
+      "bytes": 73564,
+      "title": "Desktop App"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/docker",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/docker.html",
+      "textPath": "text/docs/user-guide/docker.txt",
+      "bytes": 184422,
+      "title": "Hermes Agent — Docker"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/acp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/acp.html",
+      "textPath": "text/docs/user-guide/features/acp.txt",
+      "bytes": 53409,
+      "title": "ACP Editor Integration"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/api-server",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/api-server.html",
+      "textPath": "text/docs/user-guide/features/api-server.txt",
+      "bytes": 125165,
+      "title": "API Server"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/batch-processing",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/batch-processing.html",
+      "textPath": "text/docs/user-guide/features/batch-processing.txt",
+      "bytes": 69368,
+      "title": "Batch Processing"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/browser",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/browser.html",
+      "textPath": "text/docs/user-guide/features/browser.txt",
+      "bytes": 127489,
+      "title": "Browser Automation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/built-in-plugins",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/built-in-plugins.html",
+      "textPath": "text/docs/user-guide/features/built-in-plugins.txt",
+      "bytes": 61668,
+      "title": "Built-in Plugins"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/code-execution",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/code-execution.html",
+      "textPath": "text/docs/user-guide/features/code-execution.txt",
+      "bytes": 91760,
+      "title": "Code Execution (Programmatic Tool Calling)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/codex-app-server-runtime",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/codex-app-server-runtime.html",
+      "textPath": "text/docs/user-guide/features/codex-app-server-runtime.txt",
+      "bytes": 97536,
+      "title": "Codex App-Server Runtime"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/computer-use",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/computer-use.html",
+      "textPath": "text/docs/user-guide/features/computer-use.txt",
+      "bytes": 40931,
+      "title": "Computer Use (macOS)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/context-files.html",
+      "textPath": "text/docs/user-guide/features/context-files.txt",
+      "bytes": 58005,
+      "title": "Context Files"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/context-references",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/context-references.html",
+      "textPath": "text/docs/user-guide/features/context-references.txt",
+      "bytes": 41730,
+      "title": "Context References"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/credential-pools",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/credential-pools.html",
+      "textPath": "text/docs/user-guide/features/credential-pools.txt",
+      "bytes": 60964,
+      "title": "Credential Pools"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/cron",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/cron.html",
+      "textPath": "text/docs/user-guide/features/cron.txt",
+      "bytes": 152898,
+      "title": "Scheduled Tasks (Cron)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/curator",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/curator.html",
+      "textPath": "text/docs/user-guide/features/curator.txt",
+      "bytes": 71579,
+      "title": "Curator"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/delegation.html",
+      "textPath": "text/docs/user-guide/features/delegation.txt",
+      "bytes": 83645,
+      "title": "Subagent Delegation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/deliverable-mode",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/deliverable-mode.html",
+      "textPath": "text/docs/user-guide/features/deliverable-mode.txt",
+      "bytes": 37251,
+      "title": "Deliverable Mode"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/extending-the-dashboard",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/extending-the-dashboard.html",
+      "textPath": "text/docs/user-guide/features/extending-the-dashboard.txt",
+      "bytes": 231025,
+      "title": "Extending the Dashboard"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/fallback-providers.html",
+      "textPath": "text/docs/user-guide/features/fallback-providers.txt",
+      "bytes": 91924,
+      "title": "Fallback Providers"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/goals",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/goals.html",
+      "textPath": "text/docs/user-guide/features/goals.txt",
+      "bytes": 51093,
+      "title": "Persistent Goals ( /goal )"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/honcho",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/honcho.html",
+      "textPath": "text/docs/user-guide/features/honcho.txt",
+      "bytes": 60537,
+      "title": "Honcho Memory"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/hooks",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/hooks.html",
+      "textPath": "text/docs/user-guide/features/hooks.txt",
+      "bytes": 363957,
+      "title": "Event Hooks"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/image-generation",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/image-generation.html",
+      "textPath": "text/docs/user-guide/features/image-generation.txt",
+      "bytes": 44805,
+      "title": "Image Generation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/kanban.html",
+      "textPath": "text/docs/user-guide/features/kanban.txt",
+      "bytes": 186056,
+      "title": "Kanban — Multi-Agent Profile Collaboration"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban-tutorial",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/kanban-tutorial.html",
+      "textPath": "text/docs/user-guide/features/kanban-tutorial.txt",
+      "bytes": 94129,
+      "title": "Kanban tutorial"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban-worker-lanes",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/kanban-worker-lanes.html",
+      "textPath": "text/docs/user-guide/features/kanban-worker-lanes.txt",
+      "bytes": 45364,
+      "title": "Kanban worker lanes"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/lsp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/lsp.html",
+      "textPath": "text/docs/user-guide/features/lsp.txt",
+      "bytes": 52261,
+      "title": "Language Server Protocol (LSP)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/mcp.html",
+      "textPath": "text/docs/user-guide/features/mcp.txt",
+      "bytes": 146296,
+      "title": "MCP (Model Context Protocol)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/memory.html",
+      "textPath": "text/docs/user-guide/features/memory.txt",
+      "bytes": 63633,
+      "title": "Persistent Memory"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory-providers",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/memory-providers.html",
+      "textPath": "text/docs/user-guide/features/memory-providers.txt",
+      "bytes": 112784,
+      "title": "Memory Providers"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/overview",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/overview.html",
+      "textPath": "text/docs/user-guide/features/overview.txt",
+      "bytes": 35055,
+      "title": "Features Overview"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/personality",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/personality.html",
+      "textPath": "text/docs/user-guide/features/personality.txt",
+      "bytes": 54531,
+      "title": "Personality & SOUL.md"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/plugins.html",
+      "textPath": "text/docs/user-guide/features/plugins.txt",
+      "bytes": 91992,
+      "title": "Plugins"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/provider-routing",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/provider-routing.html",
+      "textPath": "text/docs/user-guide/features/provider-routing.txt",
+      "bytes": 56840,
+      "title": "Provider Routing"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/skills.html",
+      "textPath": "text/docs/user-guide/features/skills.txt",
+      "bytes": 171279,
+      "title": "Skills System"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skins",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/skins.html",
+      "textPath": "text/docs/user-guide/features/skins.txt",
+      "bytes": 76182,
+      "title": "Skins & Themes"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/spotify",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/spotify.html",
+      "textPath": "text/docs/user-guide/features/spotify.txt",
+      "bytes": 63181,
+      "title": "Spotify"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/subscription-proxy",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/subscription-proxy.html",
+      "textPath": "text/docs/user-guide/features/subscription-proxy.txt",
+      "bytes": 45752,
+      "title": "Subscription Proxy"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/tool-gateway",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/tool-gateway.html",
+      "textPath": "text/docs/user-guide/features/tool-gateway.txt",
+      "bytes": 51015,
+      "title": "Nous Tool Gateway"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/tool-search",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/tool-search.html",
+      "textPath": "text/docs/user-guide/features/tool-search.txt",
+      "bytes": 29542,
+      "title": "Tool Search"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/tools",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/tools.html",
+      "textPath": "text/docs/user-guide/features/tools.txt",
+      "bytes": 59434,
+      "title": "Tools & Toolsets"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/tts",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/tts.html",
+      "textPath": "text/docs/user-guide/features/tts.txt",
+      "bytes": 166202,
+      "title": "Voice & TTS"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/vision",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/vision.html",
+      "textPath": "text/docs/user-guide/features/vision.txt",
+      "bytes": 58423,
+      "title": "Vision & Image Paste"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/voice-mode",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/voice-mode.html",
+      "textPath": "text/docs/user-guide/features/voice-mode.txt",
+      "bytes": 105950,
+      "title": "Voice Mode"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/web-dashboard",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/web-dashboard.html",
+      "textPath": "text/docs/user-guide/features/web-dashboard.txt",
+      "bytes": 200264,
+      "title": "Web Dashboard"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/web-search",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/web-search.html",
+      "textPath": "text/docs/user-guide/features/web-search.txt",
+      "bytes": 88119,
+      "title": "Web Search & Extract"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/x-search",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/features/x-search.html",
+      "textPath": "text/docs/user-guide/features/x-search.txt",
+      "bytes": 44860,
+      "title": "X (Twitter) Search"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/git-worktrees",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/git-worktrees.html",
+      "textPath": "text/docs/user-guide/git-worktrees.txt",
+      "bytes": 42467,
+      "title": "Git Worktrees"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/index.html",
+      "textPath": "text/docs/user-guide/messaging/index.txt",
+      "bytes": 110344,
+      "title": "Messaging Gateway"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/bluebubbles",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/bluebubbles.html",
+      "textPath": "text/docs/user-guide/messaging/bluebubbles.txt",
+      "bytes": 48273,
+      "title": "BlueBubbles (iMessage)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/dingtalk",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/dingtalk.html",
+      "textPath": "text/docs/user-guide/messaging/dingtalk.txt",
+      "bytes": 66696,
+      "title": "DingTalk Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/discord",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/discord.html",
+      "textPath": "text/docs/user-guide/messaging/discord.txt",
+      "bytes": 156209,
+      "title": "Discord Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/email",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/email.html",
+      "textPath": "text/docs/user-guide/messaging/email.txt",
+      "bytes": 48724,
+      "title": "Email Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/feishu",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/feishu.html",
+      "textPath": "text/docs/user-guide/messaging/feishu.txt",
+      "bytes": 101499,
+      "title": "Feishu / Lark Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/google_chat",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/google_chat.html",
+      "textPath": "text/docs/user-guide/messaging/google_chat.txt",
+      "bytes": 60448,
+      "title": "Google Chat Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/homeassistant",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/homeassistant.html",
+      "textPath": "text/docs/user-guide/messaging/homeassistant.txt",
+      "bytes": 59746,
+      "title": "Home Assistant Integration"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/line",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/line.html",
+      "textPath": "text/docs/user-guide/messaging/line.txt",
+      "bytes": 48713,
+      "title": "LINE Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/matrix",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/matrix.html",
+      "textPath": "text/docs/user-guide/messaging/matrix.txt",
+      "bytes": 158472,
+      "title": "Matrix Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/mattermost",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/mattermost.html",
+      "textPath": "text/docs/user-guide/messaging/mattermost.txt",
+      "bytes": 70234,
+      "title": "Mattermost Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/msgraph-webhook",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/msgraph-webhook.html",
+      "textPath": "text/docs/user-guide/messaging/msgraph-webhook.txt",
+      "bytes": 45350,
+      "title": "Microsoft Graph Webhook Listener"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/ntfy",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/ntfy.html",
+      "textPath": "text/docs/user-guide/messaging/ntfy.txt",
+      "bytes": 48371,
+      "title": "ntfy"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/open-webui",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/open-webui.html",
+      "textPath": "text/docs/user-guide/messaging/open-webui.txt",
+      "bytes": 79676,
+      "title": "Open WebUI Integration"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/photon",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/photon.html",
+      "textPath": "text/docs/user-guide/messaging/photon.txt",
+      "bytes": 47614,
+      "title": "Photon iMessage"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/qqbot",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/qqbot.html",
+      "textPath": "text/docs/user-guide/messaging/qqbot.txt",
+      "bytes": 43172,
+      "title": "QQ Bot"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/signal",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/signal.html",
+      "textPath": "text/docs/user-guide/messaging/signal.txt",
+      "bytes": 59918,
+      "title": "Signal Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/simplex",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/simplex.html",
+      "textPath": "text/docs/user-guide/messaging/simplex.txt",
+      "bytes": 43380,
+      "title": "SimpleX Chat"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/slack",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/slack.html",
+      "textPath": "text/docs/user-guide/messaging/slack.txt",
+      "bytes": 112190,
+      "title": "Slack Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/sms",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/sms.html",
+      "textPath": "text/docs/user-guide/messaging/sms.txt",
+      "bytes": 48694,
+      "title": "SMS Setup (Twilio)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/teams",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/teams.html",
+      "textPath": "text/docs/user-guide/messaging/teams.txt",
+      "bytes": 61293,
+      "title": "Microsoft Teams Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/teams-meetings",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/teams-meetings.html",
+      "textPath": "text/docs/user-guide/messaging/teams-meetings.txt",
+      "bytes": 59959,
+      "title": "Microsoft Teams Meetings"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/telegram.html",
+      "textPath": "text/docs/user-guide/messaging/telegram.txt",
+      "bytes": 220615,
+      "title": "Telegram Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/webhooks",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/webhooks.html",
+      "textPath": "text/docs/user-guide/messaging/webhooks.txt",
+      "bytes": 100941,
+      "title": "Webhooks"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/wecom",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/wecom.html",
+      "textPath": "text/docs/user-guide/messaging/wecom.txt",
+      "bytes": 61107,
+      "title": "WeCom (Enterprise WeChat)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/wecom-callback",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/wecom-callback.html",
+      "textPath": "text/docs/user-guide/messaging/wecom-callback.txt",
+      "bytes": 49169,
+      "title": "WeCom Callback (Self-Built App)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/weixin",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/weixin.html",
+      "textPath": "text/docs/user-guide/messaging/weixin.txt",
+      "bytes": 64723,
+      "title": "Weixin (WeChat)"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/whatsapp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/whatsapp.html",
+      "textPath": "text/docs/user-guide/messaging/whatsapp.txt",
+      "bytes": 57724,
+      "title": "WhatsApp Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/whatsapp-cloud",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/whatsapp-cloud.html",
+      "textPath": "text/docs/user-guide/messaging/whatsapp-cloud.txt",
+      "bytes": 78353,
+      "title": "WhatsApp Business Cloud API Setup"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/yuanbao",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/messaging/yuanbao.html",
+      "textPath": "text/docs/user-guide/messaging/yuanbao.txt",
+      "bytes": 66520,
+      "title": "Yuanbao"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/multi-profile-gateways",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/multi-profile-gateways.html",
+      "textPath": "text/docs/user-guide/multi-profile-gateways.txt",
+      "bytes": 83000,
+      "title": "Running Many Gateways at Once"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/profile-distributions",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/profile-distributions.html",
+      "textPath": "text/docs/user-guide/profile-distributions.txt",
+      "bytes": 119075,
+      "title": "Profile Distributions: Share a Whole Agent"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/profiles",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/profiles.html",
+      "textPath": "text/docs/user-guide/profiles.txt",
+      "bytes": 68729,
+      "title": "Profiles: Running Multiple Agents"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/secrets/",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/secrets/index.html",
+      "textPath": "text/docs/user-guide/secrets/index.txt",
+      "bytes": 26003,
+      "title": "Secrets"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/secrets/bitwarden",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/secrets/bitwarden.html",
+      "textPath": "text/docs/user-guide/secrets/bitwarden.txt",
+      "bytes": 45506,
+      "title": "Bitwarden Secrets Manager"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/security.html",
+      "textPath": "text/docs/user-guide/security.txt",
+      "bytes": 126120,
+      "title": "Security"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/sessions",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/sessions.html",
+      "textPath": "text/docs/user-guide/sessions.txt",
+      "bytes": 96378,
+      "title": "Sessions"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-apple-notes",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/apple/apple-apple-notes.html",
+      "textPath": "text/docs/user-guide/skills/bundled/apple/apple-apple-notes.txt",
+      "bytes": 47274,
+      "title": "Apple Notes"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-apple-reminders",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/apple/apple-apple-reminders.html",
+      "textPath": "text/docs/user-guide/skills/bundled/apple/apple-apple-reminders.txt",
+      "bytes": 54315,
+      "title": "Apple Reminders"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-findmy",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/apple/apple-findmy.html",
+      "textPath": "text/docs/user-guide/skills/bundled/apple/apple-findmy.txt",
+      "bytes": 56188,
+      "title": "Findmy"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-imessage",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/apple/apple-imessage.html",
+      "textPath": "text/docs/user-guide/skills/bundled/apple/apple-imessage.txt",
+      "bytes": 51978,
+      "title": "Imessage"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-macos-computer-use",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/apple/apple-macos-computer-use.html",
+      "textPath": "text/docs/user-guide/skills/bundled/apple/apple-macos-computer-use.txt",
+      "bytes": 54875,
+      "title": "Macos Computer Use"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-claude-code",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-claude-code.html",
+      "textPath": "text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-claude-code.txt",
+      "bytes": 157046,
+      "title": "Claude Code"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-codex",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-codex.html",
+      "textPath": "text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-codex.txt",
+      "bytes": 53215,
+      "title": "Codex"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent.html",
+      "textPath": "text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent.txt",
+      "bytes": 181652,
+      "title": "Hermes Agent"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-kanban-codex-lane",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-kanban-codex-lane.html",
+      "textPath": "text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-kanban-codex-lane.txt",
+      "bytes": 74010,
+      "title": "Kanban Codex Lane"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-opencode",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-opencode.html",
+      "textPath": "text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-opencode.txt",
+      "bytes": 59554,
+      "title": "Opencode"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-architecture-diagram",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-architecture-diagram.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-architecture-diagram.txt",
+      "bytes": 66784,
+      "title": "Architecture Diagram"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-ascii-art",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-ascii-art.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-ascii-art.txt",
+      "bytes": 108525,
+      "title": "Ascii Art"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-ascii-video",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-ascii-video.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-ascii-video.txt",
+      "bytes": 74451,
+      "title": "Ascii Video"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-baoyu-infographic",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-baoyu-infographic.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-baoyu-infographic.txt",
+      "bytes": 61282,
+      "title": "Baoyu Infographic"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-claude-design",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-claude-design.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-claude-design.txt",
+      "bytes": 76588,
+      "title": "Claude Design"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-comfyui",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-comfyui.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-comfyui.txt",
+      "bytes": 133017,
+      "title": "Comfyui"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-design-md",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-design-md.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-design-md.txt",
+      "bytes": 76059,
+      "title": "Design Md"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-excalidraw",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-excalidraw.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-excalidraw.txt",
+      "bytes": 95224,
+      "title": "Excalidraw"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-humanizer",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-humanizer.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-humanizer.txt",
+      "bytes": 97935,
+      "title": "Humanizer"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-manim-video",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-manim-video.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-manim-video.txt",
+      "bytes": 84970,
+      "title": "Manim Video"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-p5js",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-p5js.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-p5js.txt",
+      "bytes": 181336,
+      "title": "P5Js"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-popular-web-designs",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-popular-web-designs.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-popular-web-designs.txt",
+      "bytes": 71634,
+      "title": "Popular Web Designs"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-pretext",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-pretext.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-pretext.txt",
+      "bytes": 83357,
+      "title": "Pretext"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-sketch",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-sketch.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-sketch.txt",
+      "bytes": 79700,
+      "title": "Sketch"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-songwriting-and-ai-music",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-songwriting-and-ai-music.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-songwriting-and-ai-music.txt",
+      "bytes": 58338,
+      "title": "Songwriting And Ai Music"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-touchdesigner-mcp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/creative/creative-touchdesigner-mcp.html",
+      "textPath": "text/docs/user-guide/skills/bundled/creative/creative-touchdesigner-mcp.txt",
+      "bytes": 97018,
+      "title": "Touchdesigner Mcp"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/data-science/data-science-jupyter-live-kernel",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/data-science/data-science-jupyter-live-kernel.html",
+      "textPath": "text/docs/user-guide/skills/bundled/data-science/data-science-jupyter-live-kernel.txt",
+      "bytes": 53606,
+      "title": "Jupyter Live Kernel"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/devops/devops-kanban-orchestrator",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/devops/devops-kanban-orchestrator.html",
+      "textPath": "text/docs/user-guide/skills/bundled/devops/devops-kanban-orchestrator.txt",
+      "bytes": 78277,
+      "title": "Kanban Orchestrator"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/devops/devops-kanban-worker",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/devops/devops-kanban-worker.html",
+      "textPath": "text/docs/user-guide/skills/bundled/devops/devops-kanban-worker.txt",
+      "bytes": 79886,
+      "title": "Kanban Worker"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/dogfood/dogfood-dogfood",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/dogfood/dogfood-dogfood.html",
+      "textPath": "text/docs/user-guide/skills/bundled/dogfood/dogfood-dogfood.txt",
+      "bytes": 49656,
+      "title": "Dogfood"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/email/email-himalaya",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/email/email-himalaya.html",
+      "textPath": "text/docs/user-guide/skills/bundled/email/email-himalaya.txt",
+      "bytes": 80158,
+      "title": "Himalaya"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-codebase-inspection",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/github/github-codebase-inspection.html",
+      "textPath": "text/docs/user-guide/skills/bundled/github/github-codebase-inspection.txt",
+      "bytes": 54819,
+      "title": "Codebase Inspection"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-auth",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/github/github-github-auth.html",
+      "textPath": "text/docs/user-guide/skills/bundled/github/github-github-auth.txt",
+      "bytes": 87473,
+      "title": "Github Auth"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-code-review",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/github/github-github-code-review.html",
+      "textPath": "text/docs/user-guide/skills/bundled/github/github-github-code-review.txt",
+      "bytes": 175413,
+      "title": "Github Code Review"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-issues",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/github/github-github-issues.html",
+      "textPath": "text/docs/user-guide/skills/bundled/github/github-github-issues.txt",
+      "bytes": 129897,
+      "title": "Github Issues"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-pr-workflow",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/github/github-github-pr-workflow.html",
+      "textPath": "text/docs/user-guide/skills/bundled/github/github-github-pr-workflow.txt",
+      "bytes": 140575,
+      "title": "Github Pr Workflow"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-repo-management",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/github/github-github-repo-management.html",
+      "textPath": "text/docs/user-guide/skills/bundled/github/github-github-repo-management.txt",
+      "bytes": 175906,
+      "title": "Github Repo Management"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-gif-search",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/media/media-gif-search.html",
+      "textPath": "text/docs/user-guide/skills/bundled/media/media-gif-search.txt",
+      "bytes": 49364,
+      "title": "Gif Search"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-heartmula",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/media/media-heartmula.html",
+      "textPath": "text/docs/user-guide/skills/bundled/media/media-heartmula.txt",
+      "bytes": 64404,
+      "title": "Heartmula"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-songsee",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/media/media-songsee.html",
+      "textPath": "text/docs/user-guide/skills/bundled/media/media-songsee.txt",
+      "bytes": 44383,
+      "title": "Songsee"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-youtube-content",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/media/media-youtube-content.html",
+      "textPath": "text/docs/user-guide/skills/bundled/media/media-youtube-content.txt",
+      "bytes": 45467,
+      "title": "Youtube Content"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-evaluation-lm-evaluation-harness",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/mlops/mlops-evaluation-lm-evaluation-harness.html",
+      "textPath": "text/docs/user-guide/skills/bundled/mlops/mlops-evaluation-lm-evaluation-harness.txt",
+      "bytes": 140491,
+      "title": "Evaluating Llms Harness"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-evaluation-weights-and-biases",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/mlops/mlops-evaluation-weights-and-biases.html",
+      "textPath": "text/docs/user-guide/skills/bundled/mlops/mlops-evaluation-weights-and-biases.txt",
+      "bytes": 204039,
+      "title": "Weights And Biases"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-huggingface-hub",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/mlops/mlops-huggingface-hub.html",
+      "textPath": "text/docs/user-guide/skills/bundled/mlops/mlops-huggingface-hub.txt",
+      "bytes": 46998,
+      "title": "Huggingface Hub"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-inference-llama-cpp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/mlops/mlops-inference-llama-cpp.html",
+      "textPath": "text/docs/user-guide/skills/bundled/mlops/mlops-inference-llama-cpp.txt",
+      "bytes": 82419,
+      "title": "Llama Cpp"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-inference-vllm",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/mlops/mlops-inference-vllm.html",
+      "textPath": "text/docs/user-guide/skills/bundled/mlops/mlops-inference-vllm.txt",
+      "bytes": 95335,
+      "title": "Serving Llms Vllm"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-models-audiocraft",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/mlops/mlops-models-audiocraft.html",
+      "textPath": "text/docs/user-guide/skills/bundled/mlops/mlops-models-audiocraft.txt",
+      "bytes": 198913,
+      "title": "Audiocraft Audio Generation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-models-segment-anything",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/mlops/mlops-models-segment-anything.html",
+      "textPath": "text/docs/user-guide/skills/bundled/mlops/mlops-models-segment-anything.txt",
+      "bytes": 187032,
+      "title": "Segment Anything Model"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/note-taking/note-taking-obsidian",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/note-taking/note-taking-obsidian.html",
+      "textPath": "text/docs/user-guide/skills/bundled/note-taking/note-taking-obsidian.txt",
+      "bytes": 41034,
+      "title": "Obsidian"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-airtable",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-airtable.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-airtable.txt",
+      "bytes": 104808,
+      "title": "Airtable"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-google-workspace",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-google-workspace.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-google-workspace.txt",
+      "bytes": 96804,
+      "title": "Google Workspace"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-maps",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-maps.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-maps.txt",
+      "bytes": 66982,
+      "title": "Maps"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-nano-pdf",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-nano-pdf.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-nano-pdf.txt",
+      "bytes": 43618,
+      "title": "Nano Pdf"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-notion",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-notion.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-notion.txt",
+      "bytes": 144374,
+      "title": "Notion"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-ocr-and-documents",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-ocr-and-documents.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-ocr-and-documents.txt",
+      "bytes": 67534,
+      "title": "Ocr And Documents"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-powerpoint",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-powerpoint.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-powerpoint.txt",
+      "bytes": 62821,
+      "title": "Powerpoint"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-teams-meeting-pipeline",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/productivity/productivity-teams-meeting-pipeline.html",
+      "textPath": "text/docs/user-guide/skills/bundled/productivity/productivity-teams-meeting-pipeline.txt",
+      "bytes": 56234,
+      "title": "Teams Meeting Pipeline"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-arxiv",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/research/research-arxiv.html",
+      "textPath": "text/docs/user-guide/skills/bundled/research/research-arxiv.txt",
+      "bytes": 82338,
+      "title": "Arxiv"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-blogwatcher",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/research/research-blogwatcher.html",
+      "textPath": "text/docs/user-guide/skills/bundled/research/research-blogwatcher.txt",
+      "bytes": 52239,
+      "title": "Blogwatcher"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-llm-wiki",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/research/research-llm-wiki.html",
+      "textPath": "text/docs/user-guide/skills/bundled/research/research-llm-wiki.txt",
+      "bytes": 101503,
+      "title": "Llm Wiki"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-polymarket",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/research/research-polymarket.html",
+      "textPath": "text/docs/user-guide/skills/bundled/research/research-polymarket.txt",
+      "bytes": 42598,
+      "title": "Polymarket"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-research-paper-writing",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/research/research-research-paper-writing.html",
+      "textPath": "text/docs/user-guide/skills/bundled/research/research-research-paper-writing.txt",
+      "bytes": 378312,
+      "title": "Research Paper Writing"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/smart-home/smart-home-openhue",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/smart-home/smart-home-openhue.html",
+      "textPath": "text/docs/user-guide/skills/bundled/smart-home/smart-home-openhue.txt",
+      "bytes": 56320,
+      "title": "Openhue"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/social-media/social-media-xurl",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/social-media/social-media-xurl.html",
+      "textPath": "text/docs/user-guide/skills/bundled/social-media/social-media-xurl.txt",
+      "bytes": 97082,
+      "title": "Xurl"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-hermes-agent-skill-authoring",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-hermes-agent-skill-authoring.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-hermes-agent-skill-authoring.txt",
+      "bytes": 66545,
+      "title": "Hermes Agent Skill Authoring"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-node-inspect-debugger",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-node-inspect-debugger.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-node-inspect-debugger.txt",
+      "bytes": 117378,
+      "title": "Node Inspect Debugger"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-plan",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-plan.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-plan.txt",
+      "bytes": 84434,
+      "title": "Plan"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-python-debugpy",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-python-debugpy.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-python-debugpy.txt",
+      "bytes": 124692,
+      "title": "Python Debugpy"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-requesting-code-review",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-requesting-code-review.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-requesting-code-review.txt",
+      "bytes": 94259,
+      "title": "Requesting Code Review"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-simplify-code",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-simplify-code.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-simplify-code.txt",
+      "bytes": 54250,
+      "title": "Simplify Code"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-spike",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-spike.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-spike.txt",
+      "bytes": 64980,
+      "title": "Spike"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-systematic-debugging",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-systematic-debugging.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-systematic-debugging.txt",
+      "bytes": 78521,
+      "title": "Systematic Debugging"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-test-driven-development",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/software-development/software-development-test-driven-development.html",
+      "textPath": "text/docs/user-guide/skills/bundled/software-development/software-development-test-driven-development.txt",
+      "bytes": 79132,
+      "title": "Test Driven Development"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/yuanbao/yuanbao-yuanbao",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/bundled/yuanbao/yuanbao-yuanbao.html",
+      "textPath": "text/docs/user-guide/skills/bundled/yuanbao/yuanbao-yuanbao.txt",
+      "bytes": 49368,
+      "title": "Yuanbao"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/google-workspace",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/google-workspace.html",
+      "textPath": "text/docs/user-guide/skills/google-workspace.txt",
+      "bytes": 52525,
+      "title": "Google Workspace Skill"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-antigravity-cli",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-antigravity-cli.html",
+      "textPath": "text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-antigravity-cli.txt",
+      "bytes": 54558,
+      "title": "Antigravity Cli"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-blackbox",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-blackbox.html",
+      "textPath": "text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-blackbox.txt",
+      "bytes": 54172,
+      "title": "Blackbox"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-grok",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-grok.html",
+      "textPath": "text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-grok.txt",
+      "bytes": 73574,
+      "title": "Grok"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-honcho",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-honcho.html",
+      "textPath": "text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-honcho.txt",
+      "bytes": 95459,
+      "title": "Honcho"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-openhands",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-openhands.html",
+      "textPath": "text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-openhands.txt",
+      "bytes": 56424,
+      "title": "Openhands"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/blockchain/blockchain-evm",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/blockchain/blockchain-evm.html",
+      "textPath": "text/docs/user-guide/skills/optional/blockchain/blockchain-evm.txt",
+      "bytes": 64709,
+      "title": "Evm"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/blockchain/blockchain-hyperliquid",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/blockchain/blockchain-hyperliquid.html",
+      "textPath": "text/docs/user-guide/skills/optional/blockchain/blockchain-hyperliquid.txt",
+      "bytes": 69928,
+      "title": "Hyperliquid"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/blockchain/blockchain-solana",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/blockchain/blockchain-solana.html",
+      "textPath": "text/docs/user-guide/skills/optional/blockchain/blockchain-solana.txt",
+      "bytes": 57056,
+      "title": "Solana"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/communication/communication-one-three-one-rule",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/communication/communication-one-three-one-rule.html",
+      "textPath": "text/docs/user-guide/skills/optional/communication/communication-one-three-one-rule.txt",
+      "bytes": 43396,
+      "title": "One Three One Rule"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-baoyu-article-illustrator",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-baoyu-article-illustrator.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-baoyu-article-illustrator.txt",
+      "bytes": 63334,
+      "title": "Baoyu Article Illustrator"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-baoyu-comic",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-baoyu-comic.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-baoyu-comic.txt",
+      "bytes": 67927,
+      "title": "Baoyu Comic"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-blender-mcp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-blender-mcp.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-blender-mcp.txt",
+      "bytes": 47089,
+      "title": "Blender Mcp"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-concept-diagrams",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-concept-diagrams.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-concept-diagrams.txt",
+      "bytes": 127440,
+      "title": "Concept Diagrams"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-creative-ideation",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-creative-ideation.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-creative-ideation.txt",
+      "bytes": 52753,
+      "title": "Ideation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-hyperframes",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-hyperframes.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-hyperframes.txt",
+      "bytes": 71175,
+      "title": "Hyperframes"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-kanban-video-orchestrator",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-kanban-video-orchestrator.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-kanban-video-orchestrator.txt",
+      "bytes": 61580,
+      "title": "Kanban Video Orchestrator"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-meme-generation",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-meme-generation.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-meme-generation.txt",
+      "bytes": 56783,
+      "title": "Meme Generation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-pixel-art",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/creative/creative-pixel-art.html",
+      "textPath": "text/docs/user-guide/skills/optional/creative/creative-pixel-art.txt",
+      "bytes": 66615,
+      "title": "Pixel Art"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-cli",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/devops/devops-cli.html",
+      "textPath": "text/docs/user-guide/skills/optional/devops/devops-cli.txt",
+      "bytes": 62437,
+      "title": "Inference Sh Cli"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-docker-management",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/devops/devops-docker-management.html",
+      "textPath": "text/docs/user-guide/skills/optional/devops/devops-docker-management.txt",
+      "bytes": 98684,
+      "title": "Docker Management"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-hermes-s6-container-supervision",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/devops/devops-hermes-s6-container-supervision.html",
+      "textPath": "text/docs/user-guide/skills/optional/devops/devops-hermes-s6-container-supervision.txt",
+      "bytes": 71203,
+      "title": "Hermes S6 Container Supervision"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-pinggy-tunnel",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/devops/devops-pinggy-tunnel.html",
+      "textPath": "text/docs/user-guide/skills/optional/devops/devops-pinggy-tunnel.txt",
+      "bytes": 121822,
+      "title": "Pinggy Tunnel"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-watchers",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/devops/devops-watchers.html",
+      "textPath": "text/docs/user-guide/skills/optional/devops/devops-watchers.txt",
+      "bytes": 49339,
+      "title": "Watchers"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/dogfood/dogfood-adversarial-ux-test",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/dogfood/dogfood-adversarial-ux-test.html",
+      "textPath": "text/docs/user-guide/skills/optional/dogfood/dogfood-adversarial-ux-test.txt",
+      "bytes": 55583,
+      "title": "Adversarial Ux Test"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/email/email-agentmail",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/email/email-agentmail.html",
+      "textPath": "text/docs/user-guide/skills/optional/email/email-agentmail.txt",
+      "bytes": 51187,
+      "title": "Agentmail"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-3-statement-model",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-3-statement-model.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-3-statement-model.txt",
+      "bytes": 79222,
+      "title": "3 Statement Model"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-comps-analysis",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-comps-analysis.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-comps-analysis.txt",
+      "bytes": 110758,
+      "title": "Comps Analysis"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-dcf-model",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-dcf-model.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-dcf-model.txt",
+      "bytes": 172938,
+      "title": "Dcf Model"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-excel-author",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-excel-author.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-excel-author.txt",
+      "bytes": 106104,
+      "title": "Excel Author"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-lbo-model",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-lbo-model.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-lbo-model.txt",
+      "bytes": 77700,
+      "title": "Lbo Model"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-merger-model",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-merger-model.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-merger-model.txt",
+      "bytes": 50349,
+      "title": "Merger Model"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-pptx-author",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-pptx-author.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-pptx-author.txt",
+      "bytes": 87495,
+      "title": "Pptx Author"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-stocks",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/finance/finance-stocks.html",
+      "textPath": "text/docs/user-guide/skills/optional/finance/finance-stocks.txt",
+      "bytes": 47074,
+      "title": "Stocks"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/gaming/gaming-minecraft-modpack-server",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/gaming/gaming-minecraft-modpack-server.html",
+      "textPath": "text/docs/user-guide/skills/optional/gaming/gaming-minecraft-modpack-server.txt",
+      "bytes": 64839,
+      "title": "Minecraft Modpack Server"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/gaming/gaming-pokemon-player",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/gaming/gaming-pokemon-player.html",
+      "textPath": "text/docs/user-guide/skills/optional/gaming/gaming-pokemon-player.txt",
+      "bytes": 59899,
+      "title": "Pokemon Player"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/health/health-fitness-nutrition",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/health/health-fitness-nutrition.html",
+      "textPath": "text/docs/user-guide/skills/optional/health/health-fitness-nutrition.txt",
+      "bytes": 78289,
+      "title": "Fitness Nutrition"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/health/health-neuroskill-bci",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/health/health-neuroskill-bci.html",
+      "textPath": "text/docs/user-guide/skills/optional/health/health-neuroskill-bci.txt",
+      "bytes": 95718,
+      "title": "Neuroskill Bci"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mcp/mcp-fastmcp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mcp/mcp-fastmcp.html",
+      "textPath": "text/docs/user-guide/skills/optional/mcp/mcp-fastmcp.txt",
+      "bytes": 64848,
+      "title": "Fastmcp"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mcp/mcp-mcporter",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mcp/mcp-mcporter.html",
+      "textPath": "text/docs/user-guide/skills/optional/mcp/mcp-mcporter.txt",
+      "bytes": 57369,
+      "title": "Mcporter"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/migration/migration-openclaw-migration",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/migration/migration-openclaw-migration.html",
+      "textPath": "text/docs/user-guide/skills/optional/migration/migration-openclaw-migration.txt",
+      "bytes": 66449,
+      "title": "Openclaw Migration"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-accelerate",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-accelerate.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-accelerate.txt",
+      "bytes": 118710,
+      "title": "Huggingface Accelerate"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-chroma",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-chroma.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-chroma.txt",
+      "bytes": 149604,
+      "title": "Chroma"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-clip",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-clip.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-clip.txt",
+      "bytes": 121110,
+      "title": "Clip"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-faiss",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-faiss.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-faiss.txt",
+      "bytes": 92157,
+      "title": "Faiss"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-flash-attention",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-flash-attention.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-flash-attention.txt",
+      "bytes": 137411,
+      "title": "Optimizing Attention Flash"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-guidance",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-guidance.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-guidance.txt",
+      "bytes": 208992,
+      "title": "Guidance"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-huggingface-tokenizers",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-huggingface-tokenizers.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-huggingface-tokenizers.txt",
+      "bytes": 157354,
+      "title": "Huggingface Tokenizers"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-inference-outlines",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-inference-outlines.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-inference-outlines.txt",
+      "bytes": 224160,
+      "title": "Outlines"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-instructor",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-instructor.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-instructor.txt",
+      "bytes": 252320,
+      "title": "Instructor"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-lambda-labs",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-lambda-labs.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-lambda-labs.txt",
+      "bytes": 147622,
+      "title": "Lambda Labs Gpu Cloud"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-llava",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-llava.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-llava.txt",
+      "bytes": 113936,
+      "title": "Llava"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-modal",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-modal.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-modal.txt",
+      "bytes": 137319,
+      "title": "Modal Serverless Gpu"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-nemo-curator",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-nemo-curator.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-nemo-curator.txt",
+      "bytes": 131355,
+      "title": "Nemo Curator"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-obliteratus",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-obliteratus.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-obliteratus.txt",
+      "bytes": 98821,
+      "title": "Obliteratus"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-peft",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-peft.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-peft.txt",
+      "bytes": 153873,
+      "title": "Peft Fine Tuning"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-pinecone",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-pinecone.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-pinecone.txt",
+      "bytes": 146489,
+      "title": "Pinecone"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-pytorch-fsdp",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-pytorch-fsdp.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-pytorch-fsdp.txt",
+      "bytes": 220274,
+      "title": "Pytorch Fsdp"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-pytorch-lightning",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-pytorch-lightning.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-pytorch-lightning.txt",
+      "bytes": 134922,
+      "title": "Pytorch Lightning"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-qdrant",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-qdrant.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-qdrant.txt",
+      "bytes": 195280,
+      "title": "Qdrant Vector Search"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-research-dspy",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-research-dspy.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-research-dspy.txt",
+      "bytes": 223063,
+      "title": "Dspy"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-saelens",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-saelens.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-saelens.txt",
+      "bytes": 141681,
+      "title": "Sparse Autoencoder Training"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-simpo",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-simpo.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-simpo.txt",
+      "bytes": 81692,
+      "title": "Simpo Training"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-slime",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-slime.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-slime.txt",
+      "bytes": 134641,
+      "title": "Slime Rl Training"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-stable-diffusion",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-stable-diffusion.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-stable-diffusion.txt",
+      "bytes": 157050,
+      "title": "Stable Diffusion Image Generation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-tensorrt-llm",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-tensorrt-llm.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-tensorrt-llm.txt",
+      "bytes": 75937,
+      "title": "Tensorrt Llm"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-torchtitan",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-torchtitan.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-torchtitan.txt",
+      "bytes": 108351,
+      "title": "Distributed Llm Pretraining Torchtitan"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-training-axolotl",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-training-axolotl.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-training-axolotl.txt",
+      "bytes": 64824,
+      "title": "Axolotl"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-training-trl-fine-tuning",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-training-trl-fine-tuning.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-training-trl-fine-tuning.txt",
+      "bytes": 136689,
+      "title": "Fine Tuning With Trl"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-training-unsloth",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-training-unsloth.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-training-unsloth.txt",
+      "bytes": 50853,
+      "title": "Unsloth"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-whisper",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/mlops/mlops-whisper.html",
+      "textPath": "text/docs/user-guide/skills/optional/mlops/mlops-whisper.txt",
+      "bytes": 112728,
+      "title": "Whisper"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-canvas",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/productivity/productivity-canvas.html",
+      "textPath": "text/docs/user-guide/skills/optional/productivity/productivity-canvas.txt",
+      "bytes": 55286,
+      "title": "Canvas"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-here-now",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/productivity/productivity-here-now.html",
+      "textPath": "text/docs/user-guide/skills/optional/productivity/productivity-here-now.txt",
+      "bytes": 68244,
+      "title": "Here.Now"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-memento-flashcards",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/productivity/productivity-memento-flashcards.html",
+      "textPath": "text/docs/user-guide/skills/optional/productivity/productivity-memento-flashcards.txt",
+      "bytes": 74042,
+      "title": "Memento Flashcards"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-shop-app",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/productivity/productivity-shop-app.html",
+      "textPath": "text/docs/user-guide/skills/optional/productivity/productivity-shop-app.txt",
+      "bytes": 68672,
+      "title": "Shop App"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-shopify",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/productivity/productivity-shopify.html",
+      "textPath": "text/docs/user-guide/skills/optional/productivity/productivity-shopify.txt",
+      "bytes": 105556,
+      "title": "Shopify"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-siyuan",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/productivity/productivity-siyuan.html",
+      "textPath": "text/docs/user-guide/skills/optional/productivity/productivity-siyuan.txt",
+      "bytes": 122058,
+      "title": "Siyuan"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-telephony",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/productivity/productivity-telephony.html",
+      "textPath": "text/docs/user-guide/skills/optional/productivity/productivity-telephony.txt",
+      "bytes": 95179,
+      "title": "Telephony"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-bioinformatics",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-bioinformatics.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-bioinformatics.txt",
+      "bytes": 68866,
+      "title": "Bioinformatics"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-darwinian-evolver",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-darwinian-evolver.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-darwinian-evolver.txt",
+      "bytes": 65928,
+      "title": "Darwinian Evolver"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-domain-intel",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-domain-intel.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-domain-intel.txt",
+      "bytes": 49179,
+      "title": "Domain Intel"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-drug-discovery",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-drug-discovery.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-drug-discovery.txt",
+      "bytes": 106582,
+      "title": "Drug Discovery"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-duckduckgo-search",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-duckduckgo-search.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-duckduckgo-search.txt",
+      "bytes": 92173,
+      "title": "Duckduckgo Search"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-gitnexus-explorer",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-gitnexus-explorer.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-gitnexus-explorer.txt",
+      "bytes": 106317,
+      "title": "Gitnexus Explorer"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-osint-investigation",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-osint-investigation.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-osint-investigation.txt",
+      "bytes": 77858,
+      "title": "Osint Investigation"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-parallel-cli",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-parallel-cli.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-parallel-cli.txt",
+      "bytes": 93119,
+      "title": "Parallel Cli"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-qmd",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-qmd.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-qmd.txt",
+      "bytes": 105219,
+      "title": "Qmd"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-scrapling",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-scrapling.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-scrapling.txt",
+      "bytes": 130346,
+      "title": "Scrapling"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-searxng-search",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/research/research-searxng-search.html",
+      "textPath": "text/docs/user-guide/skills/optional/research/research-searxng-search.txt",
+      "bytes": 79592,
+      "title": "Searxng Search"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-1password",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/security/security-1password.html",
+      "textPath": "text/docs/user-guide/skills/optional/security/security-1password.txt",
+      "bytes": 67613,
+      "title": "1Password"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-godmode",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/security/security-godmode.html",
+      "textPath": "text/docs/user-guide/skills/optional/security/security-godmode.txt",
+      "bytes": 117352,
+      "title": "Godmode"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-oss-forensics",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/security/security-oss-forensics.html",
+      "textPath": "text/docs/user-guide/skills/optional/security/security-oss-forensics.txt",
+      "bytes": 98583,
+      "title": "Oss Forensics"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-sherlock",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/security/security-sherlock.html",
+      "textPath": "text/docs/user-guide/skills/optional/security/security-sherlock.txt",
+      "bytes": 57154,
+      "title": "Sherlock"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-web-pentest",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/security/security-web-pentest.html",
+      "textPath": "text/docs/user-guide/skills/optional/security/security-web-pentest.txt",
+      "bytes": 62153,
+      "title": "Web Pentest"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/software-development/software-development-code-wiki",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/software-development/software-development-code-wiki.html",
+      "textPath": "text/docs/user-guide/skills/optional/software-development/software-development-code-wiki.txt",
+      "bytes": 140157,
+      "title": "Code Wiki"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/software-development/software-development-rest-graphql-debug",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/software-development/software-development-rest-graphql-debug.html",
+      "textPath": "text/docs/user-guide/skills/optional/software-development/software-development-rest-graphql-debug.txt",
+      "bytes": 137629,
+      "title": "Rest Graphql Debug"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/software-development/software-development-subagent-driven-development",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/software-development/software-development-subagent-driven-development.html",
+      "textPath": "text/docs/user-guide/skills/optional/software-development/software-development-subagent-driven-development.txt",
+      "bytes": 90115,
+      "title": "Subagent Driven Development"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/web-development/web-development-page-agent",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/skills/optional/web-development/web-development-page-agent.html",
+      "textPath": "text/docs/user-guide/skills/optional/web-development/web-development-page-agent.txt",
+      "bytes": 71354,
+      "title": "Page Agent"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/tui",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/tui.html",
+      "textPath": "text/docs/user-guide/tui.txt",
+      "bytes": 65533,
+      "title": "TUI"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/windows-native",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/windows-native.html",
+      "textPath": "text/docs/user-guide/windows-native.txt",
+      "bytes": 69575,
+      "title": "Windows (Native) Guide"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/windows-wsl-quickstart",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-guide/windows-wsl-quickstart.html",
+      "textPath": "text/docs/user-guide/windows-wsl-quickstart.txt",
+      "bytes": 71434,
+      "title": "Windows (WSL2) Guide"
+    },
+    {
+      "url": "https://hermes-agent.nousresearch.com/docs/user-stories",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/html; charset=utf-8",
+      "rawPath": "raw/docs/user-stories.html",
+      "textPath": "text/docs/user-stories.txt",
+      "bytes": 290983,
+      "title": "User Stories & Use Cases"
+    }
+  ],
+  "failures": []
+}

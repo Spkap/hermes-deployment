@@ -1,0 +1,355 @@
+# Hermes Agent Docs Mirror
+
+Generated: 2026-06-12T14:02:05.621Z
+Sitemap: https://hermes-agent.nousresearch.com/docs/sitemap.xml
+Pages saved: 346
+Failures: 0
+
+## Pages
+
+- [Hermes Agent](https://hermes-agent.nousresearch.com/docs/) - 200 - `text/docs/index.txt`
+- [llms-full-04ee8aacb3095705ef23117b67e0238a.txt](https://hermes-agent.nousresearch.com/docs/assets/files/llms-full-04ee8aacb3095705ef23117b67e0238a.txt) - 200 - `text/docs/assets/files/llms-full-04ee8aacb3095705ef23117b67e0238a.txt`
+- [ACP Internals](https://hermes-agent.nousresearch.com/docs/developer-guide/acp-internals) - 200 - `text/docs/developer-guide/acp-internals.txt`
+- [Adding a Platform Adapter](https://hermes-agent.nousresearch.com/docs/developer-guide/adding-platform-adapters) - 200 - `text/docs/developer-guide/adding-platform-adapters.txt`
+- [Adding Providers](https://hermes-agent.nousresearch.com/docs/developer-guide/adding-providers) - 200 - `text/docs/developer-guide/adding-providers.txt`
+- [Adding Tools](https://hermes-agent.nousresearch.com/docs/developer-guide/adding-tools) - 200 - `text/docs/developer-guide/adding-tools.txt`
+- [Agent Loop Internals](https://hermes-agent.nousresearch.com/docs/developer-guide/agent-loop) - 200 - `text/docs/developer-guide/agent-loop.txt`
+- [Architecture](https://hermes-agent.nousresearch.com/docs/developer-guide/architecture) - 200 - `text/docs/developer-guide/architecture.txt`
+- [Browser CDP Supervisor](https://hermes-agent.nousresearch.com/docs/developer-guide/browser-supervisor) - 200 - `text/docs/developer-guide/browser-supervisor.txt`
+- [Context Compression and Caching](https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching) - 200 - `text/docs/developer-guide/context-compression-and-caching.txt`
+- [Building a Context Engine Plugin](https://hermes-agent.nousresearch.com/docs/developer-guide/context-engine-plugin) - 200 - `text/docs/developer-guide/context-engine-plugin.txt`
+- [Contributing](https://hermes-agent.nousresearch.com/docs/developer-guide/contributing) - 200 - `text/docs/developer-guide/contributing.txt`
+- [Creating Skills](https://hermes-agent.nousresearch.com/docs/developer-guide/creating-skills) - 200 - `text/docs/developer-guide/creating-skills.txt`
+- [Cron Internals](https://hermes-agent.nousresearch.com/docs/developer-guide/cron-internals) - 200 - `text/docs/developer-guide/cron-internals.txt`
+- [Extending the CLI](https://hermes-agent.nousresearch.com/docs/developer-guide/extending-the-cli) - 200 - `text/docs/developer-guide/extending-the-cli.txt`
+- [Gateway Internals](https://hermes-agent.nousresearch.com/docs/developer-guide/gateway-internals) - 200 - `text/docs/developer-guide/gateway-internals.txt`
+- [Building an Image Generation Provider Plugin](https://hermes-agent.nousresearch.com/docs/developer-guide/image-gen-provider-plugin) - 200 - `text/docs/developer-guide/image-gen-provider-plugin.txt`
+- [Building a Memory Provider Plugin](https://hermes-agent.nousresearch.com/docs/developer-guide/memory-provider-plugin) - 200 - `text/docs/developer-guide/memory-provider-plugin.txt`
+- [Building a Model Provider Plugin](https://hermes-agent.nousresearch.com/docs/developer-guide/model-provider-plugin) - 200 - `text/docs/developer-guide/model-provider-plugin.txt`
+- [Plugin LLM Access](https://hermes-agent.nousresearch.com/docs/developer-guide/plugin-llm-access) - 200 - `text/docs/developer-guide/plugin-llm-access.txt`
+- [Programmatic Integration](https://hermes-agent.nousresearch.com/docs/developer-guide/programmatic-integration) - 200 - `text/docs/developer-guide/programmatic-integration.txt`
+- [Prompt Assembly](https://hermes-agent.nousresearch.com/docs/developer-guide/prompt-assembly) - 200 - `text/docs/developer-guide/prompt-assembly.txt`
+- [Provider Runtime Resolution](https://hermes-agent.nousresearch.com/docs/developer-guide/provider-runtime) - 200 - `text/docs/developer-guide/provider-runtime.txt`
+- [Session Storage](https://hermes-agent.nousresearch.com/docs/developer-guide/session-storage) - 200 - `text/docs/developer-guide/session-storage.txt`
+- [Tools Runtime](https://hermes-agent.nousresearch.com/docs/developer-guide/tools-runtime) - 200 - `text/docs/developer-guide/tools-runtime.txt`
+- [Trajectory Format](https://hermes-agent.nousresearch.com/docs/developer-guide/trajectory-format) - 200 - `text/docs/developer-guide/trajectory-format.txt`
+- [Building a Video Generation Provider Plugin](https://hermes-agent.nousresearch.com/docs/developer-guide/video-gen-provider-plugin) - 200 - `text/docs/developer-guide/video-gen-provider-plugin.txt`
+- [Building a Web Search Provider Plugin](https://hermes-agent.nousresearch.com/docs/developer-guide/web-search-provider-plugin) - 200 - `text/docs/developer-guide/web-search-provider-plugin.txt`
+- [Installation](https://hermes-agent.nousresearch.com/docs/getting-started/installation) - 200 - `text/docs/getting-started/installation.txt`
+- [Learning Path](https://hermes-agent.nousresearch.com/docs/getting-started/learning-path) - 200 - `text/docs/getting-started/learning-path.txt`
+- [Nix & NixOS Setup](https://hermes-agent.nousresearch.com/docs/getting-started/nix-setup) - 200 - `text/docs/getting-started/nix-setup.txt`
+- [Quickstart](https://hermes-agent.nousresearch.com/docs/getting-started/quickstart) - 200 - `text/docs/getting-started/quickstart.txt`
+- [Hermes on Android with Termux](https://hermes-agent.nousresearch.com/docs/getting-started/termux) - 200 - `text/docs/getting-started/termux.txt`
+- [Updating & Uninstalling](https://hermes-agent.nousresearch.com/docs/getting-started/updating) - 200 - `text/docs/getting-started/updating.txt`
+- [Automate Anything with Cron](https://hermes-agent.nousresearch.com/docs/guides/automate-with-cron) - 200 - `text/docs/guides/automate-with-cron.txt`
+- [Automation Blueprints](https://hermes-agent.nousresearch.com/docs/guides/automation-blueprints) - 200 - `text/docs/guides/automation-blueprints.txt`
+- [AWS Bedrock](https://hermes-agent.nousresearch.com/docs/guides/aws-bedrock) - 200 - `text/docs/guides/aws-bedrock.txt`
+- [Microsoft Foundry](https://hermes-agent.nousresearch.com/docs/guides/azure-foundry) - 200 - `text/docs/guides/azure-foundry.txt`
+- [Build a Hermes Plugin](https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugin) - 200 - `text/docs/guides/build-a-hermes-plugin.txt`
+- [Script-Only Cron Jobs](https://hermes-agent.nousresearch.com/docs/guides/cron-script-only) - 200 - `text/docs/guides/cron-script-only.txt`
+- [Cron Troubleshooting](https://hermes-agent.nousresearch.com/docs/guides/cron-troubleshooting) - 200 - `text/docs/guides/cron-troubleshooting.txt`
+- [Tutorial: Build a Daily Briefing Bot](https://hermes-agent.nousresearch.com/docs/guides/daily-briefing-bot) - 200 - `text/docs/guides/daily-briefing-bot.txt`
+- [Delegation & Parallel Work](https://hermes-agent.nousresearch.com/docs/guides/delegation-patterns) - 200 - `text/docs/guides/delegation-patterns.txt`
+- [Tutorial: Build a GitHub PR Review Agent](https://hermes-agent.nousresearch.com/docs/guides/github-pr-review-agent) - 200 - `text/docs/guides/github-pr-review-agent.txt`
+- [Google Gemini](https://hermes-agent.nousresearch.com/docs/guides/google-gemini) - 200 - `text/docs/guides/google-gemini.txt`
+- [Run Local LLMs on Mac](https://hermes-agent.nousresearch.com/docs/guides/local-llm-on-mac) - 200 - `text/docs/guides/local-llm-on-mac.txt`
+- [Run Hermes Locally with Ollama — Zero API Cost](https://hermes-agent.nousresearch.com/docs/guides/local-ollama-setup) - 200 - `text/docs/guides/local-ollama-setup.txt`
+- [Register a Microsoft Graph Application](https://hermes-agent.nousresearch.com/docs/guides/microsoft-graph-app-registration) - 200 - `text/docs/guides/microsoft-graph-app-registration.txt`
+- [Migrate from OpenClaw](https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw) - 200 - `text/docs/guides/migrate-from-openclaw.txt`
+- [MiniMax OAuth](https://hermes-agent.nousresearch.com/docs/guides/minimax-oauth) - 200 - `text/docs/guides/minimax-oauth.txt`
+- [OAuth over SSH / Remote Hosts](https://hermes-agent.nousresearch.com/docs/guides/oauth-over-ssh) - 200 - `text/docs/guides/oauth-over-ssh.txt`
+- [Operate the Teams Meeting Pipeline](https://hermes-agent.nousresearch.com/docs/guides/operate-teams-meeting-pipeline) - 200 - `text/docs/guides/operate-teams-meeting-pipeline.txt`
+- [Pipe Script Output to Messaging Platforms](https://hermes-agent.nousresearch.com/docs/guides/pipe-script-output) - 200 - `text/docs/guides/pipe-script-output.txt`
+- [Using Hermes as a Python Library](https://hermes-agent.nousresearch.com/docs/guides/python-library) - 200 - `text/docs/guides/python-library.txt`
+- [Run Hermes Agent with Nous Portal](https://hermes-agent.nousresearch.com/docs/guides/run-hermes-with-nous-portal) - 200 - `text/docs/guides/run-hermes-with-nous-portal.txt`
+- [Run Nemotron 3 Ultra free in Hermes Agent](https://hermes-agent.nousresearch.com/docs/guides/run-nemotron-3-ultra-free) - 200 - `text/docs/guides/run-nemotron-3-ultra-free.txt`
+- [Set Up a Team Telegram Assistant](https://hermes-agent.nousresearch.com/docs/guides/team-telegram-assistant) - 200 - `text/docs/guides/team-telegram-assistant.txt`
+- [Tips & Best Practices](https://hermes-agent.nousresearch.com/docs/guides/tips) - 200 - `text/docs/guides/tips.txt`
+- [Use MCP with Hermes](https://hermes-agent.nousresearch.com/docs/guides/use-mcp-with-hermes) - 200 - `text/docs/guides/use-mcp-with-hermes.txt`
+- [Use SOUL.md with Hermes](https://hermes-agent.nousresearch.com/docs/guides/use-soul-with-hermes) - 200 - `text/docs/guides/use-soul-with-hermes.txt`
+- [Use Voice Mode with Hermes](https://hermes-agent.nousresearch.com/docs/guides/use-voice-mode-with-hermes) - 200 - `text/docs/guides/use-voice-mode-with-hermes.txt`
+- [Automated GitHub PR Comments with Webhooks](https://hermes-agent.nousresearch.com/docs/guides/webhook-github-pr-review) - 200 - `text/docs/guides/webhook-github-pr-review.txt`
+- [Working with Skills](https://hermes-agent.nousresearch.com/docs/guides/work-with-skills) - 200 - `text/docs/guides/work-with-skills.txt`
+- [xAI Grok OAuth (SuperGrok / X Premium+)](https://hermes-agent.nousresearch.com/docs/guides/xai-grok-oauth) - 200 - `text/docs/guides/xai-grok-oauth.txt`
+- [Integrations](https://hermes-agent.nousresearch.com/docs/integrations/) - 200 - `text/docs/integrations/index.txt`
+- [Nous Portal](https://hermes-agent.nousresearch.com/docs/integrations/nous-portal) - 200 - `text/docs/integrations/nous-portal.txt`
+- [AI Providers](https://hermes-agent.nousresearch.com/docs/integrations/providers) - 200 - `text/docs/integrations/providers.txt`
+- [Automation Blueprints](https://hermes-agent.nousresearch.com/docs/reference/automation-blueprints-catalog) - 200 - `text/docs/reference/automation-blueprints-catalog.txt`
+- [CLI Commands Reference](https://hermes-agent.nousresearch.com/docs/reference/cli-commands) - 200 - `text/docs/reference/cli-commands.txt`
+- [Environment Variables Reference](https://hermes-agent.nousresearch.com/docs/reference/environment-variables) - 200 - `text/docs/reference/environment-variables.txt`
+- [FAQ & Troubleshooting](https://hermes-agent.nousresearch.com/docs/reference/faq) - 200 - `text/docs/reference/faq.txt`
+- [MCP Config Reference](https://hermes-agent.nousresearch.com/docs/reference/mcp-config-reference) - 200 - `text/docs/reference/mcp-config-reference.txt`
+- [Model Catalog](https://hermes-agent.nousresearch.com/docs/reference/model-catalog) - 200 - `text/docs/reference/model-catalog.txt`
+- [Optional Skills Catalog](https://hermes-agent.nousresearch.com/docs/reference/optional-skills-catalog) - 200 - `text/docs/reference/optional-skills-catalog.txt`
+- [Profile Commands Reference](https://hermes-agent.nousresearch.com/docs/reference/profile-commands) - 200 - `text/docs/reference/profile-commands.txt`
+- [Bundled Skills Catalog](https://hermes-agent.nousresearch.com/docs/reference/skills-catalog) - 200 - `text/docs/reference/skills-catalog.txt`
+- [Slash Commands Reference](https://hermes-agent.nousresearch.com/docs/reference/slash-commands) - 200 - `text/docs/reference/slash-commands.txt`
+- [Built-in Tools Reference](https://hermes-agent.nousresearch.com/docs/reference/tools-reference) - 200 - `text/docs/reference/tools-reference.txt`
+- [Toolsets Reference](https://hermes-agent.nousresearch.com/docs/reference/toolsets-reference) - 200 - `text/docs/reference/toolsets-reference.txt`
+- [Search the documentation](https://hermes-agent.nousresearch.com/docs/search) - 200 - `text/docs/search.txt`
+- [Skills Hub](https://hermes-agent.nousresearch.com/docs/skills/) - 200 - `text/docs/skills/index.txt`
+- [Checkpoints and /rollback](https://hermes-agent.nousresearch.com/docs/user-guide/checkpoints-and-rollback) - 200 - `text/docs/user-guide/checkpoints-and-rollback.txt`
+- [CLI Interface](https://hermes-agent.nousresearch.com/docs/user-guide/cli) - 200 - `text/docs/user-guide/cli.txt`
+- [Configuration](https://hermes-agent.nousresearch.com/docs/user-guide/configuration) - 200 - `text/docs/user-guide/configuration.txt`
+- [Configuring Models](https://hermes-agent.nousresearch.com/docs/user-guide/configuring-models) - 200 - `text/docs/user-guide/configuring-models.txt`
+- [Desktop App](https://hermes-agent.nousresearch.com/docs/user-guide/desktop) - 200 - `text/docs/user-guide/desktop.txt`
+- [Hermes Agent — Docker](https://hermes-agent.nousresearch.com/docs/user-guide/docker) - 200 - `text/docs/user-guide/docker.txt`
+- [ACP Editor Integration](https://hermes-agent.nousresearch.com/docs/user-guide/features/acp) - 200 - `text/docs/user-guide/features/acp.txt`
+- [API Server](https://hermes-agent.nousresearch.com/docs/user-guide/features/api-server) - 200 - `text/docs/user-guide/features/api-server.txt`
+- [Batch Processing](https://hermes-agent.nousresearch.com/docs/user-guide/features/batch-processing) - 200 - `text/docs/user-guide/features/batch-processing.txt`
+- [Browser Automation](https://hermes-agent.nousresearch.com/docs/user-guide/features/browser) - 200 - `text/docs/user-guide/features/browser.txt`
+- [Built-in Plugins](https://hermes-agent.nousresearch.com/docs/user-guide/features/built-in-plugins) - 200 - `text/docs/user-guide/features/built-in-plugins.txt`
+- [Code Execution (Programmatic Tool Calling)](https://hermes-agent.nousresearch.com/docs/user-guide/features/code-execution) - 200 - `text/docs/user-guide/features/code-execution.txt`
+- [Codex App-Server Runtime](https://hermes-agent.nousresearch.com/docs/user-guide/features/codex-app-server-runtime) - 200 - `text/docs/user-guide/features/codex-app-server-runtime.txt`
+- [Computer Use (macOS)](https://hermes-agent.nousresearch.com/docs/user-guide/features/computer-use) - 200 - `text/docs/user-guide/features/computer-use.txt`
+- [Context Files](https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files) - 200 - `text/docs/user-guide/features/context-files.txt`
+- [Context References](https://hermes-agent.nousresearch.com/docs/user-guide/features/context-references) - 200 - `text/docs/user-guide/features/context-references.txt`
+- [Credential Pools](https://hermes-agent.nousresearch.com/docs/user-guide/features/credential-pools) - 200 - `text/docs/user-guide/features/credential-pools.txt`
+- [Scheduled Tasks (Cron)](https://hermes-agent.nousresearch.com/docs/user-guide/features/cron) - 200 - `text/docs/user-guide/features/cron.txt`
+- [Curator](https://hermes-agent.nousresearch.com/docs/user-guide/features/curator) - 200 - `text/docs/user-guide/features/curator.txt`
+- [Subagent Delegation](https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation) - 200 - `text/docs/user-guide/features/delegation.txt`
+- [Deliverable Mode](https://hermes-agent.nousresearch.com/docs/user-guide/features/deliverable-mode) - 200 - `text/docs/user-guide/features/deliverable-mode.txt`
+- [Extending the Dashboard](https://hermes-agent.nousresearch.com/docs/user-guide/features/extending-the-dashboard) - 200 - `text/docs/user-guide/features/extending-the-dashboard.txt`
+- [Fallback Providers](https://hermes-agent.nousresearch.com/docs/user-guide/features/fallback-providers) - 200 - `text/docs/user-guide/features/fallback-providers.txt`
+- [Persistent Goals ( /goal )](https://hermes-agent.nousresearch.com/docs/user-guide/features/goals) - 200 - `text/docs/user-guide/features/goals.txt`
+- [Honcho Memory](https://hermes-agent.nousresearch.com/docs/user-guide/features/honcho) - 200 - `text/docs/user-guide/features/honcho.txt`
+- [Event Hooks](https://hermes-agent.nousresearch.com/docs/user-guide/features/hooks) - 200 - `text/docs/user-guide/features/hooks.txt`
+- [Image Generation](https://hermes-agent.nousresearch.com/docs/user-guide/features/image-generation) - 200 - `text/docs/user-guide/features/image-generation.txt`
+- [Kanban — Multi-Agent Profile Collaboration](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban) - 200 - `text/docs/user-guide/features/kanban.txt`
+- [Kanban tutorial](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban-tutorial) - 200 - `text/docs/user-guide/features/kanban-tutorial.txt`
+- [Kanban worker lanes](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban-worker-lanes) - 200 - `text/docs/user-guide/features/kanban-worker-lanes.txt`
+- [Language Server Protocol (LSP)](https://hermes-agent.nousresearch.com/docs/user-guide/features/lsp) - 200 - `text/docs/user-guide/features/lsp.txt`
+- [MCP (Model Context Protocol)](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp) - 200 - `text/docs/user-guide/features/mcp.txt`
+- [Persistent Memory](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) - 200 - `text/docs/user-guide/features/memory.txt`
+- [Memory Providers](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory-providers) - 200 - `text/docs/user-guide/features/memory-providers.txt`
+- [Features Overview](https://hermes-agent.nousresearch.com/docs/user-guide/features/overview) - 200 - `text/docs/user-guide/features/overview.txt`
+- [Personality & SOUL.md](https://hermes-agent.nousresearch.com/docs/user-guide/features/personality) - 200 - `text/docs/user-guide/features/personality.txt`
+- [Plugins](https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins) - 200 - `text/docs/user-guide/features/plugins.txt`
+- [Provider Routing](https://hermes-agent.nousresearch.com/docs/user-guide/features/provider-routing) - 200 - `text/docs/user-guide/features/provider-routing.txt`
+- [Skills System](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills) - 200 - `text/docs/user-guide/features/skills.txt`
+- [Skins & Themes](https://hermes-agent.nousresearch.com/docs/user-guide/features/skins) - 200 - `text/docs/user-guide/features/skins.txt`
+- [Spotify](https://hermes-agent.nousresearch.com/docs/user-guide/features/spotify) - 200 - `text/docs/user-guide/features/spotify.txt`
+- [Subscription Proxy](https://hermes-agent.nousresearch.com/docs/user-guide/features/subscription-proxy) - 200 - `text/docs/user-guide/features/subscription-proxy.txt`
+- [Nous Tool Gateway](https://hermes-agent.nousresearch.com/docs/user-guide/features/tool-gateway) - 200 - `text/docs/user-guide/features/tool-gateway.txt`
+- [Tool Search](https://hermes-agent.nousresearch.com/docs/user-guide/features/tool-search) - 200 - `text/docs/user-guide/features/tool-search.txt`
+- [Tools & Toolsets](https://hermes-agent.nousresearch.com/docs/user-guide/features/tools) - 200 - `text/docs/user-guide/features/tools.txt`
+- [Voice & TTS](https://hermes-agent.nousresearch.com/docs/user-guide/features/tts) - 200 - `text/docs/user-guide/features/tts.txt`
+- [Vision & Image Paste](https://hermes-agent.nousresearch.com/docs/user-guide/features/vision) - 200 - `text/docs/user-guide/features/vision.txt`
+- [Voice Mode](https://hermes-agent.nousresearch.com/docs/user-guide/features/voice-mode) - 200 - `text/docs/user-guide/features/voice-mode.txt`
+- [Web Dashboard](https://hermes-agent.nousresearch.com/docs/user-guide/features/web-dashboard) - 200 - `text/docs/user-guide/features/web-dashboard.txt`
+- [Web Search & Extract](https://hermes-agent.nousresearch.com/docs/user-guide/features/web-search) - 200 - `text/docs/user-guide/features/web-search.txt`
+- [X (Twitter) Search](https://hermes-agent.nousresearch.com/docs/user-guide/features/x-search) - 200 - `text/docs/user-guide/features/x-search.txt`
+- [Git Worktrees](https://hermes-agent.nousresearch.com/docs/user-guide/git-worktrees) - 200 - `text/docs/user-guide/git-worktrees.txt`
+- [Messaging Gateway](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/) - 200 - `text/docs/user-guide/messaging/index.txt`
+- [BlueBubbles (iMessage)](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/bluebubbles) - 200 - `text/docs/user-guide/messaging/bluebubbles.txt`
+- [DingTalk Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/dingtalk) - 200 - `text/docs/user-guide/messaging/dingtalk.txt`
+- [Discord Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/discord) - 200 - `text/docs/user-guide/messaging/discord.txt`
+- [Email Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/email) - 200 - `text/docs/user-guide/messaging/email.txt`
+- [Feishu / Lark Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/feishu) - 200 - `text/docs/user-guide/messaging/feishu.txt`
+- [Google Chat Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/google_chat) - 200 - `text/docs/user-guide/messaging/google_chat.txt`
+- [Home Assistant Integration](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/homeassistant) - 200 - `text/docs/user-guide/messaging/homeassistant.txt`
+- [LINE Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/line) - 200 - `text/docs/user-guide/messaging/line.txt`
+- [Matrix Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/matrix) - 200 - `text/docs/user-guide/messaging/matrix.txt`
+- [Mattermost Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/mattermost) - 200 - `text/docs/user-guide/messaging/mattermost.txt`
+- [Microsoft Graph Webhook Listener](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/msgraph-webhook) - 200 - `text/docs/user-guide/messaging/msgraph-webhook.txt`
+- [ntfy](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/ntfy) - 200 - `text/docs/user-guide/messaging/ntfy.txt`
+- [Open WebUI Integration](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/open-webui) - 200 - `text/docs/user-guide/messaging/open-webui.txt`
+- [Photon iMessage](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/photon) - 200 - `text/docs/user-guide/messaging/photon.txt`
+- [QQ Bot](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/qqbot) - 200 - `text/docs/user-guide/messaging/qqbot.txt`
+- [Signal Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/signal) - 200 - `text/docs/user-guide/messaging/signal.txt`
+- [SimpleX Chat](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/simplex) - 200 - `text/docs/user-guide/messaging/simplex.txt`
+- [Slack Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/slack) - 200 - `text/docs/user-guide/messaging/slack.txt`
+- [SMS Setup (Twilio)](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/sms) - 200 - `text/docs/user-guide/messaging/sms.txt`
+- [Microsoft Teams Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/teams) - 200 - `text/docs/user-guide/messaging/teams.txt`
+- [Microsoft Teams Meetings](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/teams-meetings) - 200 - `text/docs/user-guide/messaging/teams-meetings.txt`
+- [Telegram Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram) - 200 - `text/docs/user-guide/messaging/telegram.txt`
+- [Webhooks](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/webhooks) - 200 - `text/docs/user-guide/messaging/webhooks.txt`
+- [WeCom (Enterprise WeChat)](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/wecom) - 200 - `text/docs/user-guide/messaging/wecom.txt`
+- [WeCom Callback (Self-Built App)](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/wecom-callback) - 200 - `text/docs/user-guide/messaging/wecom-callback.txt`
+- [Weixin (WeChat)](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/weixin) - 200 - `text/docs/user-guide/messaging/weixin.txt`
+- [WhatsApp Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/whatsapp) - 200 - `text/docs/user-guide/messaging/whatsapp.txt`
+- [WhatsApp Business Cloud API Setup](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/whatsapp-cloud) - 200 - `text/docs/user-guide/messaging/whatsapp-cloud.txt`
+- [Yuanbao](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/yuanbao) - 200 - `text/docs/user-guide/messaging/yuanbao.txt`
+- [Running Many Gateways at Once](https://hermes-agent.nousresearch.com/docs/user-guide/multi-profile-gateways) - 200 - `text/docs/user-guide/multi-profile-gateways.txt`
+- [Profile Distributions: Share a Whole Agent](https://hermes-agent.nousresearch.com/docs/user-guide/profile-distributions) - 200 - `text/docs/user-guide/profile-distributions.txt`
+- [Profiles: Running Multiple Agents](https://hermes-agent.nousresearch.com/docs/user-guide/profiles) - 200 - `text/docs/user-guide/profiles.txt`
+- [Secrets](https://hermes-agent.nousresearch.com/docs/user-guide/secrets/) - 200 - `text/docs/user-guide/secrets/index.txt`
+- [Bitwarden Secrets Manager](https://hermes-agent.nousresearch.com/docs/user-guide/secrets/bitwarden) - 200 - `text/docs/user-guide/secrets/bitwarden.txt`
+- [Security](https://hermes-agent.nousresearch.com/docs/user-guide/security) - 200 - `text/docs/user-guide/security.txt`
+- [Sessions](https://hermes-agent.nousresearch.com/docs/user-guide/sessions) - 200 - `text/docs/user-guide/sessions.txt`
+- [Apple Notes](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-apple-notes) - 200 - `text/docs/user-guide/skills/bundled/apple/apple-apple-notes.txt`
+- [Apple Reminders](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-apple-reminders) - 200 - `text/docs/user-guide/skills/bundled/apple/apple-apple-reminders.txt`
+- [Findmy](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-findmy) - 200 - `text/docs/user-guide/skills/bundled/apple/apple-findmy.txt`
+- [Imessage](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-imessage) - 200 - `text/docs/user-guide/skills/bundled/apple/apple-imessage.txt`
+- [Macos Computer Use](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/apple/apple-macos-computer-use) - 200 - `text/docs/user-guide/skills/bundled/apple/apple-macos-computer-use.txt`
+- [Claude Code](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-claude-code) - 200 - `text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-claude-code.txt`
+- [Codex](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-codex) - 200 - `text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-codex.txt`
+- [Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent) - 200 - `text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-hermes-agent.txt`
+- [Kanban Codex Lane](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-kanban-codex-lane) - 200 - `text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-kanban-codex-lane.txt`
+- [Opencode](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-opencode) - 200 - `text/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-opencode.txt`
+- [Architecture Diagram](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-architecture-diagram) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-architecture-diagram.txt`
+- [Ascii Art](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-ascii-art) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-ascii-art.txt`
+- [Ascii Video](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-ascii-video) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-ascii-video.txt`
+- [Baoyu Infographic](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-baoyu-infographic) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-baoyu-infographic.txt`
+- [Claude Design](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-claude-design) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-claude-design.txt`
+- [Comfyui](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-comfyui) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-comfyui.txt`
+- [Design Md](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-design-md) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-design-md.txt`
+- [Excalidraw](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-excalidraw) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-excalidraw.txt`
+- [Humanizer](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-humanizer) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-humanizer.txt`
+- [Manim Video](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-manim-video) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-manim-video.txt`
+- [P5Js](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-p5js) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-p5js.txt`
+- [Popular Web Designs](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-popular-web-designs) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-popular-web-designs.txt`
+- [Pretext](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-pretext) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-pretext.txt`
+- [Sketch](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-sketch) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-sketch.txt`
+- [Songwriting And Ai Music](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-songwriting-and-ai-music) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-songwriting-and-ai-music.txt`
+- [Touchdesigner Mcp](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-touchdesigner-mcp) - 200 - `text/docs/user-guide/skills/bundled/creative/creative-touchdesigner-mcp.txt`
+- [Jupyter Live Kernel](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/data-science/data-science-jupyter-live-kernel) - 200 - `text/docs/user-guide/skills/bundled/data-science/data-science-jupyter-live-kernel.txt`
+- [Kanban Orchestrator](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/devops/devops-kanban-orchestrator) - 200 - `text/docs/user-guide/skills/bundled/devops/devops-kanban-orchestrator.txt`
+- [Kanban Worker](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/devops/devops-kanban-worker) - 200 - `text/docs/user-guide/skills/bundled/devops/devops-kanban-worker.txt`
+- [Dogfood](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/dogfood/dogfood-dogfood) - 200 - `text/docs/user-guide/skills/bundled/dogfood/dogfood-dogfood.txt`
+- [Himalaya](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/email/email-himalaya) - 200 - `text/docs/user-guide/skills/bundled/email/email-himalaya.txt`
+- [Codebase Inspection](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-codebase-inspection) - 200 - `text/docs/user-guide/skills/bundled/github/github-codebase-inspection.txt`
+- [Github Auth](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-auth) - 200 - `text/docs/user-guide/skills/bundled/github/github-github-auth.txt`
+- [Github Code Review](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-code-review) - 200 - `text/docs/user-guide/skills/bundled/github/github-github-code-review.txt`
+- [Github Issues](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-issues) - 200 - `text/docs/user-guide/skills/bundled/github/github-github-issues.txt`
+- [Github Pr Workflow](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-pr-workflow) - 200 - `text/docs/user-guide/skills/bundled/github/github-github-pr-workflow.txt`
+- [Github Repo Management](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/github/github-github-repo-management) - 200 - `text/docs/user-guide/skills/bundled/github/github-github-repo-management.txt`
+- [Gif Search](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-gif-search) - 200 - `text/docs/user-guide/skills/bundled/media/media-gif-search.txt`
+- [Heartmula](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-heartmula) - 200 - `text/docs/user-guide/skills/bundled/media/media-heartmula.txt`
+- [Songsee](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-songsee) - 200 - `text/docs/user-guide/skills/bundled/media/media-songsee.txt`
+- [Youtube Content](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/media/media-youtube-content) - 200 - `text/docs/user-guide/skills/bundled/media/media-youtube-content.txt`
+- [Evaluating Llms Harness](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-evaluation-lm-evaluation-harness) - 200 - `text/docs/user-guide/skills/bundled/mlops/mlops-evaluation-lm-evaluation-harness.txt`
+- [Weights And Biases](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-evaluation-weights-and-biases) - 200 - `text/docs/user-guide/skills/bundled/mlops/mlops-evaluation-weights-and-biases.txt`
+- [Huggingface Hub](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-huggingface-hub) - 200 - `text/docs/user-guide/skills/bundled/mlops/mlops-huggingface-hub.txt`
+- [Llama Cpp](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-inference-llama-cpp) - 200 - `text/docs/user-guide/skills/bundled/mlops/mlops-inference-llama-cpp.txt`
+- [Serving Llms Vllm](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-inference-vllm) - 200 - `text/docs/user-guide/skills/bundled/mlops/mlops-inference-vllm.txt`
+- [Audiocraft Audio Generation](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-models-audiocraft) - 200 - `text/docs/user-guide/skills/bundled/mlops/mlops-models-audiocraft.txt`
+- [Segment Anything Model](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/mlops/mlops-models-segment-anything) - 200 - `text/docs/user-guide/skills/bundled/mlops/mlops-models-segment-anything.txt`
+- [Obsidian](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/note-taking/note-taking-obsidian) - 200 - `text/docs/user-guide/skills/bundled/note-taking/note-taking-obsidian.txt`
+- [Airtable](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-airtable) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-airtable.txt`
+- [Google Workspace](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-google-workspace) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-google-workspace.txt`
+- [Maps](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-maps) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-maps.txt`
+- [Nano Pdf](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-nano-pdf) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-nano-pdf.txt`
+- [Notion](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-notion) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-notion.txt`
+- [Ocr And Documents](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-ocr-and-documents) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-ocr-and-documents.txt`
+- [Powerpoint](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-powerpoint) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-powerpoint.txt`
+- [Teams Meeting Pipeline](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/productivity/productivity-teams-meeting-pipeline) - 200 - `text/docs/user-guide/skills/bundled/productivity/productivity-teams-meeting-pipeline.txt`
+- [Arxiv](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-arxiv) - 200 - `text/docs/user-guide/skills/bundled/research/research-arxiv.txt`
+- [Blogwatcher](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-blogwatcher) - 200 - `text/docs/user-guide/skills/bundled/research/research-blogwatcher.txt`
+- [Llm Wiki](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-llm-wiki) - 200 - `text/docs/user-guide/skills/bundled/research/research-llm-wiki.txt`
+- [Polymarket](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-polymarket) - 200 - `text/docs/user-guide/skills/bundled/research/research-polymarket.txt`
+- [Research Paper Writing](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/research/research-research-paper-writing) - 200 - `text/docs/user-guide/skills/bundled/research/research-research-paper-writing.txt`
+- [Openhue](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/smart-home/smart-home-openhue) - 200 - `text/docs/user-guide/skills/bundled/smart-home/smart-home-openhue.txt`
+- [Xurl](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/social-media/social-media-xurl) - 200 - `text/docs/user-guide/skills/bundled/social-media/social-media-xurl.txt`
+- [Hermes Agent Skill Authoring](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-hermes-agent-skill-authoring) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-hermes-agent-skill-authoring.txt`
+- [Node Inspect Debugger](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-node-inspect-debugger) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-node-inspect-debugger.txt`
+- [Plan](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-plan) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-plan.txt`
+- [Python Debugpy](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-python-debugpy) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-python-debugpy.txt`
+- [Requesting Code Review](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-requesting-code-review) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-requesting-code-review.txt`
+- [Simplify Code](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-simplify-code) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-simplify-code.txt`
+- [Spike](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-spike) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-spike.txt`
+- [Systematic Debugging](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-systematic-debugging) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-systematic-debugging.txt`
+- [Test Driven Development](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-test-driven-development) - 200 - `text/docs/user-guide/skills/bundled/software-development/software-development-test-driven-development.txt`
+- [Yuanbao](https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/yuanbao/yuanbao-yuanbao) - 200 - `text/docs/user-guide/skills/bundled/yuanbao/yuanbao-yuanbao.txt`
+- [Google Workspace Skill](https://hermes-agent.nousresearch.com/docs/user-guide/skills/google-workspace) - 200 - `text/docs/user-guide/skills/google-workspace.txt`
+- [Antigravity Cli](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-antigravity-cli) - 200 - `text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-antigravity-cli.txt`
+- [Blackbox](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-blackbox) - 200 - `text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-blackbox.txt`
+- [Grok](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-grok) - 200 - `text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-grok.txt`
+- [Honcho](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-honcho) - 200 - `text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-honcho.txt`
+- [Openhands](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-openhands) - 200 - `text/docs/user-guide/skills/optional/autonomous-ai-agents/autonomous-ai-agents-openhands.txt`
+- [Evm](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/blockchain/blockchain-evm) - 200 - `text/docs/user-guide/skills/optional/blockchain/blockchain-evm.txt`
+- [Hyperliquid](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/blockchain/blockchain-hyperliquid) - 200 - `text/docs/user-guide/skills/optional/blockchain/blockchain-hyperliquid.txt`
+- [Solana](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/blockchain/blockchain-solana) - 200 - `text/docs/user-guide/skills/optional/blockchain/blockchain-solana.txt`
+- [One Three One Rule](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/communication/communication-one-three-one-rule) - 200 - `text/docs/user-guide/skills/optional/communication/communication-one-three-one-rule.txt`
+- [Baoyu Article Illustrator](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-baoyu-article-illustrator) - 200 - `text/docs/user-guide/skills/optional/creative/creative-baoyu-article-illustrator.txt`
+- [Baoyu Comic](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-baoyu-comic) - 200 - `text/docs/user-guide/skills/optional/creative/creative-baoyu-comic.txt`
+- [Blender Mcp](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-blender-mcp) - 200 - `text/docs/user-guide/skills/optional/creative/creative-blender-mcp.txt`
+- [Concept Diagrams](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-concept-diagrams) - 200 - `text/docs/user-guide/skills/optional/creative/creative-concept-diagrams.txt`
+- [Ideation](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-creative-ideation) - 200 - `text/docs/user-guide/skills/optional/creative/creative-creative-ideation.txt`
+- [Hyperframes](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-hyperframes) - 200 - `text/docs/user-guide/skills/optional/creative/creative-hyperframes.txt`
+- [Kanban Video Orchestrator](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-kanban-video-orchestrator) - 200 - `text/docs/user-guide/skills/optional/creative/creative-kanban-video-orchestrator.txt`
+- [Meme Generation](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-meme-generation) - 200 - `text/docs/user-guide/skills/optional/creative/creative-meme-generation.txt`
+- [Pixel Art](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-pixel-art) - 200 - `text/docs/user-guide/skills/optional/creative/creative-pixel-art.txt`
+- [Inference Sh Cli](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-cli) - 200 - `text/docs/user-guide/skills/optional/devops/devops-cli.txt`
+- [Docker Management](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-docker-management) - 200 - `text/docs/user-guide/skills/optional/devops/devops-docker-management.txt`
+- [Hermes S6 Container Supervision](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-hermes-s6-container-supervision) - 200 - `text/docs/user-guide/skills/optional/devops/devops-hermes-s6-container-supervision.txt`
+- [Pinggy Tunnel](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-pinggy-tunnel) - 200 - `text/docs/user-guide/skills/optional/devops/devops-pinggy-tunnel.txt`
+- [Watchers](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/devops/devops-watchers) - 200 - `text/docs/user-guide/skills/optional/devops/devops-watchers.txt`
+- [Adversarial Ux Test](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/dogfood/dogfood-adversarial-ux-test) - 200 - `text/docs/user-guide/skills/optional/dogfood/dogfood-adversarial-ux-test.txt`
+- [Agentmail](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/email/email-agentmail) - 200 - `text/docs/user-guide/skills/optional/email/email-agentmail.txt`
+- [3 Statement Model](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-3-statement-model) - 200 - `text/docs/user-guide/skills/optional/finance/finance-3-statement-model.txt`
+- [Comps Analysis](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-comps-analysis) - 200 - `text/docs/user-guide/skills/optional/finance/finance-comps-analysis.txt`
+- [Dcf Model](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-dcf-model) - 200 - `text/docs/user-guide/skills/optional/finance/finance-dcf-model.txt`
+- [Excel Author](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-excel-author) - 200 - `text/docs/user-guide/skills/optional/finance/finance-excel-author.txt`
+- [Lbo Model](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-lbo-model) - 200 - `text/docs/user-guide/skills/optional/finance/finance-lbo-model.txt`
+- [Merger Model](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-merger-model) - 200 - `text/docs/user-guide/skills/optional/finance/finance-merger-model.txt`
+- [Pptx Author](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-pptx-author) - 200 - `text/docs/user-guide/skills/optional/finance/finance-pptx-author.txt`
+- [Stocks](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/finance/finance-stocks) - 200 - `text/docs/user-guide/skills/optional/finance/finance-stocks.txt`
+- [Minecraft Modpack Server](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/gaming/gaming-minecraft-modpack-server) - 200 - `text/docs/user-guide/skills/optional/gaming/gaming-minecraft-modpack-server.txt`
+- [Pokemon Player](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/gaming/gaming-pokemon-player) - 200 - `text/docs/user-guide/skills/optional/gaming/gaming-pokemon-player.txt`
+- [Fitness Nutrition](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/health/health-fitness-nutrition) - 200 - `text/docs/user-guide/skills/optional/health/health-fitness-nutrition.txt`
+- [Neuroskill Bci](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/health/health-neuroskill-bci) - 200 - `text/docs/user-guide/skills/optional/health/health-neuroskill-bci.txt`
+- [Fastmcp](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mcp/mcp-fastmcp) - 200 - `text/docs/user-guide/skills/optional/mcp/mcp-fastmcp.txt`
+- [Mcporter](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mcp/mcp-mcporter) - 200 - `text/docs/user-guide/skills/optional/mcp/mcp-mcporter.txt`
+- [Openclaw Migration](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/migration/migration-openclaw-migration) - 200 - `text/docs/user-guide/skills/optional/migration/migration-openclaw-migration.txt`
+- [Huggingface Accelerate](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-accelerate) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-accelerate.txt`
+- [Chroma](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-chroma) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-chroma.txt`
+- [Clip](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-clip) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-clip.txt`
+- [Faiss](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-faiss) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-faiss.txt`
+- [Optimizing Attention Flash](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-flash-attention) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-flash-attention.txt`
+- [Guidance](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-guidance) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-guidance.txt`
+- [Huggingface Tokenizers](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-huggingface-tokenizers) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-huggingface-tokenizers.txt`
+- [Outlines](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-inference-outlines) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-inference-outlines.txt`
+- [Instructor](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-instructor) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-instructor.txt`
+- [Lambda Labs Gpu Cloud](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-lambda-labs) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-lambda-labs.txt`
+- [Llava](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-llava) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-llava.txt`
+- [Modal Serverless Gpu](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-modal) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-modal.txt`
+- [Nemo Curator](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-nemo-curator) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-nemo-curator.txt`
+- [Obliteratus](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-obliteratus) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-obliteratus.txt`
+- [Peft Fine Tuning](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-peft) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-peft.txt`
+- [Pinecone](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-pinecone) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-pinecone.txt`
+- [Pytorch Fsdp](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-pytorch-fsdp) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-pytorch-fsdp.txt`
+- [Pytorch Lightning](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-pytorch-lightning) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-pytorch-lightning.txt`
+- [Qdrant Vector Search](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-qdrant) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-qdrant.txt`
+- [Dspy](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-research-dspy) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-research-dspy.txt`
+- [Sparse Autoencoder Training](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-saelens) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-saelens.txt`
+- [Simpo Training](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-simpo) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-simpo.txt`
+- [Slime Rl Training](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-slime) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-slime.txt`
+- [Stable Diffusion Image Generation](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-stable-diffusion) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-stable-diffusion.txt`
+- [Tensorrt Llm](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-tensorrt-llm) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-tensorrt-llm.txt`
+- [Distributed Llm Pretraining Torchtitan](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-torchtitan) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-torchtitan.txt`
+- [Axolotl](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-training-axolotl) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-training-axolotl.txt`
+- [Fine Tuning With Trl](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-training-trl-fine-tuning) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-training-trl-fine-tuning.txt`
+- [Unsloth](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-training-unsloth) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-training-unsloth.txt`
+- [Whisper](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/mlops/mlops-whisper) - 200 - `text/docs/user-guide/skills/optional/mlops/mlops-whisper.txt`
+- [Canvas](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-canvas) - 200 - `text/docs/user-guide/skills/optional/productivity/productivity-canvas.txt`
+- [Here.Now](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-here-now) - 200 - `text/docs/user-guide/skills/optional/productivity/productivity-here-now.txt`
+- [Memento Flashcards](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-memento-flashcards) - 200 - `text/docs/user-guide/skills/optional/productivity/productivity-memento-flashcards.txt`
+- [Shop App](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-shop-app) - 200 - `text/docs/user-guide/skills/optional/productivity/productivity-shop-app.txt`
+- [Shopify](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-shopify) - 200 - `text/docs/user-guide/skills/optional/productivity/productivity-shopify.txt`
+- [Siyuan](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-siyuan) - 200 - `text/docs/user-guide/skills/optional/productivity/productivity-siyuan.txt`
+- [Telephony](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/productivity/productivity-telephony) - 200 - `text/docs/user-guide/skills/optional/productivity/productivity-telephony.txt`
+- [Bioinformatics](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-bioinformatics) - 200 - `text/docs/user-guide/skills/optional/research/research-bioinformatics.txt`
+- [Darwinian Evolver](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-darwinian-evolver) - 200 - `text/docs/user-guide/skills/optional/research/research-darwinian-evolver.txt`
+- [Domain Intel](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-domain-intel) - 200 - `text/docs/user-guide/skills/optional/research/research-domain-intel.txt`
+- [Drug Discovery](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-drug-discovery) - 200 - `text/docs/user-guide/skills/optional/research/research-drug-discovery.txt`
+- [Duckduckgo Search](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-duckduckgo-search) - 200 - `text/docs/user-guide/skills/optional/research/research-duckduckgo-search.txt`
+- [Gitnexus Explorer](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-gitnexus-explorer) - 200 - `text/docs/user-guide/skills/optional/research/research-gitnexus-explorer.txt`
+- [Osint Investigation](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-osint-investigation) - 200 - `text/docs/user-guide/skills/optional/research/research-osint-investigation.txt`
+- [Parallel Cli](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-parallel-cli) - 200 - `text/docs/user-guide/skills/optional/research/research-parallel-cli.txt`
+- [Qmd](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-qmd) - 200 - `text/docs/user-guide/skills/optional/research/research-qmd.txt`
+- [Scrapling](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-scrapling) - 200 - `text/docs/user-guide/skills/optional/research/research-scrapling.txt`
+- [Searxng Search](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/research/research-searxng-search) - 200 - `text/docs/user-guide/skills/optional/research/research-searxng-search.txt`
+- [1Password](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-1password) - 200 - `text/docs/user-guide/skills/optional/security/security-1password.txt`
+- [Godmode](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-godmode) - 200 - `text/docs/user-guide/skills/optional/security/security-godmode.txt`
+- [Oss Forensics](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-oss-forensics) - 200 - `text/docs/user-guide/skills/optional/security/security-oss-forensics.txt`
+- [Sherlock](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-sherlock) - 200 - `text/docs/user-guide/skills/optional/security/security-sherlock.txt`
+- [Web Pentest](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-web-pentest) - 200 - `text/docs/user-guide/skills/optional/security/security-web-pentest.txt`
+- [Code Wiki](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/software-development/software-development-code-wiki) - 200 - `text/docs/user-guide/skills/optional/software-development/software-development-code-wiki.txt`
+- [Rest Graphql Debug](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/software-development/software-development-rest-graphql-debug) - 200 - `text/docs/user-guide/skills/optional/software-development/software-development-rest-graphql-debug.txt`
+- [Subagent Driven Development](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/software-development/software-development-subagent-driven-development) - 200 - `text/docs/user-guide/skills/optional/software-development/software-development-subagent-driven-development.txt`
+- [Page Agent](https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/web-development/web-development-page-agent) - 200 - `text/docs/user-guide/skills/optional/web-development/web-development-page-agent.txt`
+- [TUI](https://hermes-agent.nousresearch.com/docs/user-guide/tui) - 200 - `text/docs/user-guide/tui.txt`
+- [Windows (Native) Guide](https://hermes-agent.nousresearch.com/docs/user-guide/windows-native) - 200 - `text/docs/user-guide/windows-native.txt`
+- [Windows (WSL2) Guide](https://hermes-agent.nousresearch.com/docs/user-guide/windows-wsl-quickstart) - 200 - `text/docs/user-guide/windows-wsl-quickstart.txt`
+- [User Stories & Use Cases](https://hermes-agent.nousresearch.com/docs/user-stories) - 200 - `text/docs/user-stories.txt`
